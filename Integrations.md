@@ -1,0 +1,81 @@
+## 🔬 Debugger Configuration
+
+[nvim-dap] plugin lets you debug applications like in any other IDE. On top of that [nvim-dap-ui]
+extension will present for you all panels with stack, breakpoints, variables, logs, etc.
+
+To configure DAP for development:
+
+- Download codelldb VS Code plugin from: [HERE][codelldb-download]. For macOS use `darwin` version.
+- Unzip `vsix` file and set paths in the configuration below.
+- Install also [nvim-dap-ui] for a nice GUI to debug.
+- Make sure to enable `console` window from `nvim-dap-ui` to see simulator logs.
+
+```lua
+return {
+  "mfussenegger/nvim-dap",
+  dependencies = {
+    "wojciech-kulik/xcodebuild.nvim"
+  },
+  config = function()
+    local xcodebuild = require("xcodebuild.integrations.dap")
+    -- SAMPLE PATH, change it to your local codelldb path
+    local codelldbPath = os.getenv("HOME") .. "/tools/codelldb-aarch64-darwin/extension/adapter/codelldb"
+
+    xcodebuild.setup(codelldbPath)
+
+    vim.keymap.set("n", "<leader>dd", xcodebuild.build_and_debug, { desc = "Build & Debug" })
+    vim.keymap.set("n", "<leader>dr", xcodebuild.debug_without_build, { desc = "Debug Without Building" })
+    vim.keymap.set("n", "<leader>dt", xcodebuild.debug_tests, { desc = "Debug Tests" })
+    vim.keymap.set("n", "<leader>dT", xcodebuild.debug_class_tests, { desc = "Debug Class Tests" })
+    vim.keymap.set("n", "<leader>b", xcodebuild.toggle_breakpoint, { desc = "Toggle Breakpoint" })
+    vim.keymap.set("n", "<leader>B", xcodebuild.toggle_message_breakpoint, { desc = "Toggle Message Breakpoint" })
+    vim.keymap.set("n", "<leader>dx", xcodebuild.terminate_session, { desc = "Terminate Debugger" })
+  end,
+}
+```
+
+&nbsp;
+
+## 📲 Debugging On iOS 17+ Device
+
+Since iOS 17, a new secure connection between Mac and mobile devices is required.
+Xcodebuild.nvim uses [pymobiledevice3] to establish a special trusted tunnel that
+is later used for debugging. However, this operation requires `sudo` ([more details][pymobiledevice3-details]).
+
+Showing a pop-up to enter a password every time you run a debugger would be quite annoying.
+That's why the plugin provides a small script ([tools/remote_debugger](./tools/remote_debugger))
+that wraps the only two operations requiring `sudo` (starting a secure tunnel and closing it).
+
+This allows you to configure passwordless access just for this single file and make it work with
+xcodebuild.nvim. You can even make a local copy if you are worried that the content of this file
+could be changed in the future.
+
+#### Passwordless access to `remote_debugger`
+
+You can disable password requirement by updating `/etc/sudoers` file. Make sure to use the command below,
+otherwise you may break your `sudo` command:
+
+```shell
+sudo visudo -f /etc/sudoers
+```
+
+Append this line, but first update the path and the username:
+
+```
+YOUR_USERNAME ALL = (ALL) NOPASSWD: /Users/YOUR_USERNAME/.local/share/nvim/lazy/xcodebuild.nvim/tools/remote_debugger
+```
+
+#### Creating a local copy of `remote_debugger`
+
+If you don't want to configure the passwordless permission to the file that could be changed in the future,
+you can make a local copy of this script, set your local path in the config `commands.remote_debugger`,
+and update `/etc/sudoers` accordingly.
+
+**Please remember that you will have to update this file manually if it changes in the future.**
+
+[nvim-dap]: https://github.com/mfussenegger/nvim-dap
+[nvim-dap-ui]: https://github.com/rcarriga/nvim-dap-ui
+[pymobiledevice3]: https://github.com/doronz88/pymobiledevice3
+[pymobiledevice3-details]: https://github.com/doronz88/pymobiledevice3/blob/master/misc/RemoteXPC.md#trusted-tunnel
+[codelldb]: https://github.com/vadimcn/codelldb
+[codelldb-download]: https://github.com/vadimcn/codelldb/releases
