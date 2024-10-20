@@ -1,4 +1,4 @@
-### General
+### ⚙️  General
 
 | Command                      | Description                                              |
 | ---------------------------- | -------------------------------------------------------- |
@@ -18,7 +18,7 @@
 | `XcodebuildQuickfixLine`     | Try fixing issues in the current line                    |
 | `XcodebuildCodeActions`      | Show code actions for the current line                   |
 
-### Project Manager
+### 🧰  Project Manager
 
 | Command                              | Description                                                |
 | ------------------------------------ | ---------------------------------------------------------- |
@@ -36,7 +36,7 @@
 
 👉 To add a file to multiple targets use multi-select feature (by default `tab`).
 
-### Testing
+### 🧪  Testing
 
 | Command                      | Description                               |
 | ---------------------------- | ----------------------------------------- |
@@ -49,7 +49,7 @@
 | `XcodebuildTestRepeat`       | Repeat the last test run                  |
 | `XcodebuildFailingSnapshots` | Show a picker with failing snapshot tests |
 
-### Code Coverage
+### 💯  Code Coverage
 
 | Command                            | Description                                |
 | ---------------------------------- | ------------------------------------------ |
@@ -58,7 +58,7 @@
 | `XcodebuildJumpToNextCoverage`     | Jump to next code coverage mark            |
 | `XcodebuildJumpToPrevCoverage`     | Jump to previous code coverage mark        |
 
-### Test Explorer
+### ✅  Test Explorer
 
 | Command                                  | Description                    |
 | ---------------------------------------- | ------------------------------ |
@@ -68,7 +68,7 @@
 | `XcodebuildTestExplorerRunSelectedTests` | Run Selected Tests             |
 | `XcodebuildTestExplorerRerunTests`       | Re-run recently selected tests |
 
-### Configuration
+### 📦  Configuration
 
 | Command                    | Description                         |
 | -------------------------- | ----------------------------------- |
