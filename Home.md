@@ -1,3 +1,27 @@
+### 0. Requirements
+
+**Neovim environment**
+
+- [Neovim 0.9.5+][neovim]
+- [telescope.nvim] to present pickers.
+- [nui.nvim] to present floating code coverage report.
+- [nvim-tree], [neo-tree], or [oil.nvim] to visually manage your project files.
+- [nvim-dap] and [nvim-dap-ui] to debug apps.
+- [nvim-treesitter] + Swift parser to show test results for tests written using [Quick] framework.
+
+**External tools**
+
+- [xcbeautify] to format Xcode logs (you can set a different tool or disable formatting in the config).
+- [Xcodeproj] to manage project files within Neovim.
+- [Ruby] to use [Xcodeproj] gem.
+- [pymobiledevice3] to debug on physical devices and/or run apps on devices below iOS 17.
+- [xcode-build-server] to make LSP work properly with xcodeproj/xcworkspace.
+- [codelldb] to debug applications.
+- [Xcode] to build, run, and test apps. Make sure that `xcodebuild` and `xcrun simctl` work correctly.
+  Tested with Xcode 15.
+
+&nbsp;
+
 ### 1. Install the plugin using your preferred package manager
 
 💤 [lazy.nvim]
@@ -46,17 +70,17 @@ make install
 ### 3. Setup Neovim For iOS Development
 
 I wrote an article that gathers all the steps required to set up Neovim from scratch to
-develop iOS and macOS apps: [The Complete Guide To iOS & macOS Development In Neovim][ios-guide]
-
-You can also check out the sample Neovim configuration that I prepared for iOS development:
-[ios-dev-starter-nvim]
-
-[ios-guide]: https://wojciechkulik.pl/ios/the-complete-guide-to-ios-macos-development-in-neovim
-[ios-dev-starter-nvim]: https://github.com/wojciech-kulik/ios-dev-starter-nvim
+develop iOS and macOS apps: [The Complete Guide To iOS & macOS Development In Neovim][ios-guide]. You can also check out the sample Neovim configuration that I prepared for iOS development: [ios-dev-starter-nvim].
 
 &nbsp;
 
-### 4. Usage
+### 4. Configure Integrations
+
+[Here][integrations] you can find all available integrations. Pick which one you want to use and configure them.
+
+&nbsp;
+
+### 5. Usage
 
 Make sure to open your project's root directory and run `XcodebuildSetup` to configure it.
 The plugin needs several information like project file, scheme, config, device, and test plan to
@@ -65,7 +89,7 @@ run commands.
 Remember, that all the information are available in the help `:h xcodebuild`.
 Every function is documented and described both in the help and in the code.
 
-**API: ** If you want to use functions directly instead of user commands, then please see
+**API:** If you want to use functions directly instead of user commands, then please see
 [xcodebuild.actions](../tree/main/lua/xcodebuild/actions.lua) module.
 
 &nbsp;
@@ -80,3 +104,25 @@ Every function is documented and described both in the help and in the code.
 - `:h xcodebuild.events`
 - `:h xcodebuild.highlights`
 - `:h xcodebuild.dap`
+
+[ios-guide]: https://wojciechkulik.pl/ios/the-complete-guide-to-ios-macos-development-in-neovim
+[ios-dev-starter-nvim]: https://github.com/wojciech-kulik/ios-dev-starter-nvim
+[nvim-tree]: https://github.com/nvim-tree/nvim-tree.lua
+[neo-tree]: https://github.com/nvim-neo-tree/neo-tree.nvim
+[oil.nvim]: https://github.com/stevearc/oil.nvim
+[nvim-dap]: https://github.com/mfussenegger/nvim-dap
+[nvim-dap-ui]: https://github.com/rcarriga/nvim-dap-ui
+[nvim-treesitter]: https://github.com/nvim-treesitter/nvim-treesitter
+[nui.nvim]: https://github.com/MunifTanjim/nui.nvim
+[telescope.nvim]: https://github.com/nvim-telescope/telescope.nvim
+[neovim]: https://neovim.io
+[lualine.nvim]: https://github.com/nvim-lualine/lualine.nvim
+[xcbeautify]: https://github.com/tuist/xcbeautify
+[xcodeproj]: https://github.com/CocoaPods/Xcodeproj
+[ruby]: https://www.ruby-lang.org
+[pymobiledevice3]: https://github.com/doronz88/pymobiledevice3
+[xcode-build-server]: https://github.com/SolaWing/xcode-build-server
+[codelldb]: https://github.com/vadimcn/codelldb
+[xcode]: https://developer.apple.com/xcode/
+[Quick]: https://github.com/Quick/Quick
+[Integrations]: https://github.com/wojciech-kulik/xcodebuild.nvim/wiki/Integrations
