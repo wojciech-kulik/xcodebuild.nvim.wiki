@@ -6,12 +6,12 @@ The issue is caused by the fact that `xcodebuild` tries to connect to the Apple
 servers before building the project, which can take 20 seconds or more.
 Usually, those requests are not necessary, but they slow down each build.
 
-This module provides a workaround by mapping Apple servers to localhost in the
-`/etc/hosts` file during the build. It is a temporary solution and should be
-used with caution.
+You can improve the build time using two available approaches:
+1. Manual - by either editing `/etc/hosts` or blocking the `developerservices2.apple.com`
+domain in any network sniffer like Proxyman or Charles Proxy.
+2. Automatic - more advanced that requires a passwordless `sudo` permission for the script.
+If you choose this approach, you should make a copy of the script and protect it as described below.
 
-To enable this workaround, set `commands.run_xcodebuild_in_offline_mode`
-to `true` in the configuration.
 
 &nbsp;
 
@@ -25,8 +25,35 @@ to `true` in the configuration.
 > [!CAUTION]
 > Giving passwordless sudo access to that file, potentially opens a gate for malicious software
 > that could modify the file and run some evil code using `root` account. The best way to protect
-> that file is to create a local copy, change the owner to `root` and give write permission only
+> that file is to create a local copy, change the owner to `root`, and give write permission only
 > to root. Below you will find instructions on how to do that.
+
+&nbsp;
+
+👉 Enable integration that automatically blocks Apple servers
+
+Set `commands.run_xcodebuild_in_offline_mode` to `true` in the configuration.
+
+&nbsp;
+
+👉 Create a local copy of `xcodebuild_offline`
+
+To protect the script from being modified by some malicious software, 
+make a local copy of this script, and set your local path in the config 
+`commands.xcodebuild_offline`.
+
+Please remember that you will have to update this file manually if it
+changes in the future.
+
+&nbsp;
+
+👉 Protecting the local copy
+
+Now, you should limit modifications of that file to the root user only by setting:
+```bash
+chmod 755 /path/to/local/copy
+sudo chown root /path/to/local/copy
+```
 
 &nbsp;
 
@@ -44,30 +71,6 @@ Append this line, but first update the path and the username:
 ```bash
 YOUR_USERNAME ALL = (ALL) NOPASSWD: /Users/YOUR_USERNAME/.local/share/nvim/lazy/xcodebuild.nvim/tools/xcodebuild_offline
 ```
-
-&nbsp;
-
-👉 Creating a local copy of `xcodebuild_offline`
-
-If you don't want to configure the passwordless permission to the file
-that could be changed in the future, you can make a local copy of this
-script, set your local path in the config `commands.xcodebuild_offline`,
-and update `/etc/sudoers` accordingly.
-
-Please remember that you will have to update this file manually if it
-changes in the future.
-
-&nbsp;
-
-👉 Protecting the local copy
-
-If you want even more protection, you can limit modifications of that file to the root user only by setting:
-```bash
-chmod 755 /path/to/local/copy
-sudo chown root /path/to/local/copy
-```
-
-However, don't do it with the original file, because lazy might not be able to update the plugin then.
 
 &nbsp;
 
