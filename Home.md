@@ -1,4 +1,4 @@
-Install the plugin using your preferred package manager.
+### 1. Install the plugin using your preferred package manager
 
 💤 [lazy.nvim]
 
@@ -20,7 +20,7 @@ return {
 }
 ```
 
-Install external tools:
+### 2. Install external tools
 
 ```shell
 brew install xcode-build-server xcbeautify ruby pipx
