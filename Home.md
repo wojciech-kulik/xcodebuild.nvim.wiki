@@ -1,4 +1,4 @@
-### 0. Requirements
+### 1. Requirements
 
 **Neovim environment**
 
@@ -22,7 +22,7 @@
 
 &nbsp;
 
-### 1. Install the plugin using your preferred package manager
+### 2. Install the plugin using your preferred package manager
 
 💤 [lazy.nvim]
 
@@ -48,7 +48,7 @@ Below `setup` you can add some bindings. Check out [here](https://github.com/woj
 
 &nbsp;
 
-### 2. Install external tools
+### 3. Install external tools
 
 ```bash
 brew install xcode-build-server xcbeautify ruby pipx
@@ -67,20 +67,20 @@ make install
 
 &nbsp;
 
-### 3. Setup Neovim For iOS Development
+### 4. Setup Neovim For iOS Development
 
 I wrote an article that gathers all the steps required to set up Neovim from scratch to
 develop iOS and macOS apps: [The Complete Guide To iOS & macOS Development In Neovim][ios-guide]. You can also check out the sample Neovim configuration that I prepared for iOS development: [ios-dev-starter-nvim].
 
 &nbsp;
 
-### 4. Configure Integrations
+### 5. Configure Integrations
 
 [Here][integrations] you can find all available integrations. Pick which one you want to use and configure them.
 
 &nbsp;
 
-### 5. Usage
+### 6. Usage
 
 Make sure to open your project's root directory and run `XcodebuildSetup` to configure it.
 The plugin needs several information like project file, scheme, config, device, and test plan to
