@@ -20,8 +20,6 @@
     remote_debugger = nil, -- optional path to local copy of remote_debugger (check out README for details)
     remote_debugger_port = 65123, -- port used by remote debugger (passed to pymobiledevice3)
     focus_simulator_on_app_launch = true, -- focus simulator window when app is launched
-    run_xcodebuild_in_offline_mode = false, -- significantly speeds up xcodebuild by disabling network requests (requires configuration, see `:h xcodebuild.xcodebuild-offline`)
-    xcodebuild_offline = nil, -- optional path to local copy of xcodebuild-offline (see `:h xcodebuild.xcodebuild-offline`)
   },
   logs = { -- build & test logs
     auto_open_on_success_tests = false, -- open logs when tests succeeded
@@ -95,6 +93,7 @@
     open_expanded = false,
   },
   integrations = {
+    xcodebuild_offline = false, -- improves build time (requires configuration, see `:h xcodebuild.xcodebuild-offline`)
     xcode_build_server = {
       enabled = false, -- run "xcode-build-server config" when scheme changes
     },
