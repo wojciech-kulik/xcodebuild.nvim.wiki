@@ -1,5 +1,7 @@
 ## 1. Requirements
 
+Below is a list of all dependencies. However, you don't have to install all of them now. 
+
 **Neovim environment**
 
 - [Neovim 0.9.5+][neovim]
