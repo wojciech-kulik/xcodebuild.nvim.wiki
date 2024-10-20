@@ -80,7 +80,11 @@ develop iOS and macOS apps: [The Complete Guide To iOS & macOS Development In Ne
 
 &nbsp;
 
-## 6. Usage
+## 6. Improve Build Time
+
+&nbsp;
+
+## 7. Usage
 
 Make sure to open your project's root directory and run `XcodebuildSetup` to configure it.
 The plugin needs several information like project file, scheme, config, device, and test plan to
