@@ -1,4 +1,4 @@
-### 🔥  Default Config
+## 🔥  Default Config
 
 ```lua
 {
@@ -140,7 +140,7 @@
 
 &nbsp;
 
-### 🎨  Highlights
+## 🎨  Highlights
 
 Test File
 
@@ -192,7 +192,7 @@ Code Coverage (report)
 
 &nbsp;
 
-### 🤖  Auto Commands
+## 🤖  Auto Commands
 
 You can customize integration with xcodebuild.nvim plugin by subscribing to notifications.
 
