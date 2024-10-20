@@ -115,7 +115,7 @@ This approach works especially well if you are using tmux.
 
 &nbsp;
 
-## 🚥  Lualine Integration
+## 🚥  Lualine
 
 You can also integrate this plugin with [lualine.nvim].
 
