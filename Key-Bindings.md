@@ -5,7 +5,7 @@ Available when using suggested key bindings:
 - Press `<leader>X` to access the picker with all commands.
 - Press `<leader>xf` to access the picker with all Project Manager commands.
 
-### 📱 Device Picker
+### 📱  Device Picker
 - Press `<C-r>` when the picker is presented to refresh the list.  
 
 ### 📋  Logs Panel
