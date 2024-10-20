@@ -64,3 +64,15 @@ https://github.com/wojciech-kulik/xcodebuild.nvim/assets/3128467/ed7d2d2e-eaa4-4
 This plugin supports only applications. However, if you develop Swift Package for one of
 supported platforms, you can easily use this plugin by creating a sample iOS/macOS project in your root
 directory and by adding your package as a dependency.
+
+[nvim-tree]: https://github.com/nvim-tree/nvim-tree.lua
+[neo-tree]: https://github.com/nvim-neo-tree/neo-tree.nvim
+[oil.nvim]: https://github.com/stevearc/oil.nvim
+[nvim-dap]: https://github.com/mfussenegger/nvim-dap
+[nvim-dap-ui]: https://github.com/rcarriga/nvim-dap-ui
+[nvim-treesitter]: https://github.com/nvim-treesitter/nvim-treesitter
+[nui.nvim]: https://github.com/MunifTanjim/nui.nvim
+[telescope.nvim]: https://github.com/nvim-telescope/telescope.nvim
+[lualine.nvim]: https://github.com/nvim-lualine/lualine.nvim
+[swift-snapshot-testing]: https://github.com/pointfreeco/swift-snapshot-testing
+[Quick]: https://github.com/Quick/Quick
