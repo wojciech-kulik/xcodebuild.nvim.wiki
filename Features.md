@@ -76,3 +76,4 @@ directory and by adding your package as a dependency.
 [lualine.nvim]: https://github.com/nvim-lualine/lualine.nvim
 [swift-snapshot-testing]: https://github.com/pointfreeco/swift-snapshot-testing
 [Quick]: https://github.com/Quick/Quick
+[pymobiledevice3]: https://github.com/doronz88/pymobiledevice3
