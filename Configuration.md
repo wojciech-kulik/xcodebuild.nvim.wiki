@@ -234,7 +234,7 @@ Below you can find a list of all available auto commands.
 
 &nbsp;
 
-### 📦  Swift Packages Development
+### 📦  SPM Development
 
 This plugin supports only applications. However, if you develop Swift Package for one of
 supported platforms, you can easily use this plugin by creating a sample iOS/macOS project in your root
