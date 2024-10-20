@@ -36,7 +36,7 @@
 
 👉 To add a file to multiple targets use multi-select feature (by default `tab`).
 
-### 🧪  Testing
+## 🧪  Testing
 
 | Command                      | Description                               |
 | ---------------------------- | ----------------------------------------- |
