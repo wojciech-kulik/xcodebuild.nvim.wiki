@@ -1,16 +1,18 @@
 ## ⏱️  Improve Build Time
 
-`xcodebuild` CLI tool is slower than Xcode. This sections provides a workaround to improve the build time.
+`xcodebuild` CLI tool is slower than Xcode. This section provides a workaround to improve the build time.
 
 The issue is caused by the fact that `xcodebuild` tries to connect to the Apple
 servers before building the project, which can take 20 seconds or more.
 Usually, those requests are not necessary, but they slow down each build.
 
-You can improve the build time using two available approaches:
-1. Manual - by either editing `/etc/hosts` or blocking the `developerservices2.apple.com`
-domain in any network sniffer like Proxyman or Charles Proxy.
-2. Automatic - more advanced that requires a passwordless `sudo` permission for the script.
-If you choose this approach, you should make a copy of the script and protect it as described below.
+The workaround blocks `developerservices2.apple.com` domain when the `xcodebuild` tool is running by
+modifying `/etc/hosts`.
+
+You can apply this workaround in two ways:
+1. Manual - by either editing manually `/etc/hosts` and adding `127.0.0.1 developerservices2.apple.com` or by blocking the `developerservices2.apple.com` domain in any network sniffer like Proxyman or Charles Proxy.
+2. Automatic - more advanced integration that is supported by the plugin. However, it requires a passwordless `sudo` permission 
+for the script. If you choose this approach, you should make a copy of the script and protect it as described below.
 
 
 &nbsp;
