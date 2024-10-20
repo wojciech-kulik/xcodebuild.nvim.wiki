@@ -1,4 +1,4 @@
-## 🔬 Debugger Configuration
+## 🔬  Debugger Configuration
 
 [nvim-dap] plugin lets you debug applications like in any other IDE. On top of that [nvim-dap-ui]
 extension will present for you all panels with stack, breakpoints, variables, logs, etc.
@@ -36,7 +36,7 @@ return {
 
 &nbsp;
 
-## 📲 Debugging On iOS 17+ Device
+## 📲  Debugging On iOS 17+ Device
 
 Since iOS 17, a new secure connection between Mac and mobile devices is required.
 Xcodebuild.nvim uses [pymobiledevice3] to establish a special trusted tunnel that
