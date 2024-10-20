@@ -51,11 +51,12 @@ integrations = {
 👉 Run the following command to install & protect the script
 
 ```bash
-DIR=~/Library/xcodebuild.nvim && \
+DIR="$HOME/Library/xcodebuild.nvim" && \
   FILE="$DIR/xcodebuild_offline" && \
+  SOURCE="$HOME/.local/share/nvim/lazy/xcodebuild.nvim/tools/xcodebuild_offline" && \
   ME="$(whoami)" && \
   mkdir -p "$DIR" && \
-  cp "~/.local/share/nvim/lazy/xcodebuild.nvim/tools/xcodebuild_offline" "$FILE" && \
+  cp "$SOURCE" "$FILE" && \
   chmod 755 "$FILE" && \
   sudo chown root "$FILE" && \
   sudo bash -c "echo \"$ME ALL = (ALL) NOPASSWD: $FILE\" >> /etc/sudoers"
