@@ -72,7 +72,6 @@ directory and by adding your package as a dependency.
 [nvim-dap-ui]: https://github.com/rcarriga/nvim-dap-ui
 [nvim-treesitter]: https://github.com/nvim-treesitter/nvim-treesitter
 [nui.nvim]: https://github.com/MunifTanjim/nui.nvim
-[telescope.nvim]: https://github.com/nvim-telescope/telescope.nvim
 [lualine.nvim]: https://github.com/nvim-lualine/lualine.nvim
 [swift-snapshot-testing]: https://github.com/pointfreeco/swift-snapshot-testing
 [Quick]: https://github.com/Quick/Quick
