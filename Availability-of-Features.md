@@ -1,5 +1,3 @@
-##### Availability of features
-
 |             | Device (iOS <17) | Device (iOS 17+) | via Network (<17 / 17+) | Simulator | MacOS |
 | :---------: | :--------------: | :--------------: | :---------------------: | :-------: | :---: |
 |    build    |        🛠️        |        ✅        |         ❌ / ✅         |    ✅     |  ✅   |
