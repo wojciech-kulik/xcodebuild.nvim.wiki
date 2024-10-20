@@ -69,7 +69,7 @@ sudo visudo -f /etc/sudoers
 Append this line, but first update the path and the username:
 
 ```bash
-YOUR_USERNAME ALL = (ALL) NOPASSWD: /Users/YOUR_USERNAME/.local/share/nvim/lazy/xcodebuild.nvim/tools/xcodebuild_offline
+YOUR_USERNAME ALL = (ALL) NOPASSWD: /path/to/local/copy
 ```
 
 &nbsp;
