@@ -231,11 +231,3 @@ Below you can find a list of all available auto commands.
 | `XcodebuildCoverageToggled`        | `(Bool)`                                                                           |
 | `XcodebuildCoverageReportToggled`  | `visible (Bool), bufnr (Int?), winnr (Int?)`                                       |
 | `XcodebuildLogsToggled`            | `visible (Bool), bufnr (Int?), winnr (Int?)`                                       |
-
-&nbsp;
-
-### 📦  SPM Development
-
-This plugin supports only applications. However, if you develop Swift Package for one of
-supported platforms, you can easily use this plugin by creating a sample iOS/macOS project in your root
-directory and by adding your package as a dependency.
