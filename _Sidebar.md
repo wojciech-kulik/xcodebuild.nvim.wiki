@@ -1,1 +1,0 @@
-I haven't finished moving all things here, so don't forget to check out [Tips & Tricks](https://github.com/wojciech-kulik/xcodebuild.nvim/discussions/categories/tips-tricks) in Discussions 🤩
