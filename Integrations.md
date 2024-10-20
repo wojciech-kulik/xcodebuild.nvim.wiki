@@ -36,7 +36,7 @@ return {
 
 &nbsp;
 
-## 📲  Debugging On iOS 17+ Device
+## 📲  Debugging On iOS 17+
 
 Since iOS 17, a new secure connection between Mac and mobile devices is required.
 Xcodebuild.nvim uses [pymobiledevice3] to establish a special trusted tunnel that
@@ -66,6 +66,8 @@ Append this line, but first update the path and the username:
 ```
 YOUR_USERNAME ALL = (ALL) NOPASSWD: /Users/YOUR_USERNAME/.local/share/nvim/lazy/xcodebuild.nvim/tools/remote_debugger
 ```
+
+&nbsp;
 
 **Creating a local copy of `remote_debugger`**
 
