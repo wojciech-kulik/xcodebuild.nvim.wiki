@@ -234,7 +234,7 @@ Below you can find a list of all available auto commands.
 
 &nbsp;
 
-### ⌘  Suggested Key Bindings
+## ⌘  Suggested Key Bindings
 
 ```lua
 vim.keymap.set("n", "<leader>X", "<cmd>XcodebuildPicker<cr>", { desc = "Show Xcodebuild Actions" })
