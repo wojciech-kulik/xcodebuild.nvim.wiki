@@ -1,5 +1,7 @@
 ## ⏱️  Improve Build Time
 
+**This feature is not merged yet! See #202.**
+
 `xcodebuild` CLI tool is slower than Xcode. This section provides a workaround to improve the build time.
 
 The issue is caused by the fact that `xcodebuild` tries to connect to the Apple
