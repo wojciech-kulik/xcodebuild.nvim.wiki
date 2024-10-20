@@ -95,6 +95,18 @@ and update `/etc/sudoers` accordingly.
 
 &nbsp;
 
+**Protecting the local copy**
+
+If you want even more protection, you can limit modifications of that file to the root user only by setting:
+```bash
+chmod 755 /path/to/local/copy
+sudo chown root /path/to/local/copy
+```
+
+However, don't do it with the original file, because lazy might not be able to update the plugin then.
+
+&nbsp;
+
 ## 🐛  Application Logs
 
 If you installed [nvim-dap] and [nvim-dap-ui], you can easily track your app logs. The plugin automatically
