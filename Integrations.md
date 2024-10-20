@@ -205,6 +205,18 @@ Coverage Report Keys:
 | `enter` or `tab` | Expand or collapse the current node |
 | `o`              | Open source file                    |
 
+&nbsp;
+
+## 📸  Snapshot Tests Preview
+
+This plugin offers a nice list of failing snapshot tests. For each test it generates a preview image
+combining reference, failure, and difference images into one. It works with [swift-snapshot-testing] library.
+
+Run `:XcodebuildFailingSnapshots` to see the list.
+
+<img src="https://github.com/wojciech-kulik/xcodebuild.nvim/blob/main/media/snapshots.png" style="border-radius: 8px;" alt="xcodebuild.nvim - snapshot testing" />
+
+
 
 [config]: https://github.com/wojciech-kulik/xcodebuild.nvim/wiki#1-install-the-plugin-using-your-preferred-package-manager
 [nvim-dap]: https://github.com/mfussenegger/nvim-dap
@@ -214,3 +226,4 @@ Coverage Report Keys:
 [codelldb]: https://github.com/vadimcn/codelldb
 [codelldb-download]: https://github.com/vadimcn/codelldb/releases
 [lualine.nvim]: https://github.com/nvim-lualine/lualine.nvim
+[swift-snapshot-testing]: https://github.com/pointfreeco/swift-snapshot-testing
