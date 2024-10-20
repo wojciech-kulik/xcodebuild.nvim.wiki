@@ -24,7 +24,7 @@ return {
 
 ### 2. Install external tools
 
-```shell
+```bash
 brew install xcode-build-server xcbeautify ruby pipx
 gem install xcodeproj
 pipx install pymobiledevice3
@@ -32,7 +32,7 @@ pipx install pymobiledevice3
 
 To quickly install all required tools you can run:
 
-```shell
+```bash
 cd ~/.local/share/nvim/lazy/xcodebuild.nvim
 make install
 ```
