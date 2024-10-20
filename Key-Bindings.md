@@ -1,19 +1,19 @@
-### ⚙️  General
+## ⚙️  General
 
 Available when using suggested key bindings:
 
 - Press `<leader>X` to access the picker with all commands.
 - Press `<leader>xf` to access the picker with all Project Manager commands.
 
-### 📱  Device Picker
+## 📱  Device Picker
 - Press `<C-r>` when the picker is presented to refresh the list.  
 
-### 📋  Logs Panel
+## 📋  Logs Panel
 
 - Press `o` on a failed test in the summary section to jump to the failing location
 - Press `q` to close the panel
 
-### 🧪  Test Explorer
+## 🧪  Test Explorer
 
 - Press `o` to jump to the test implementation
 - Press `t` to run selected tests
