@@ -20,6 +20,8 @@ return {
 }
 ```
 
+Below `setup` you can add some bindings. Check out [here](https://github.com/wojciech-kulik/xcodebuild.nvim/wiki/Configuration#-suggested-key-bindings) for suggested key bindings.
+
 &nbsp;
 
 ### 2. Install external tools
