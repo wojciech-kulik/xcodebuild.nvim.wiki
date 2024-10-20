@@ -50,6 +50,8 @@ integrations = {
 
 👉 Run the following command to install & protect the script
 
+If you don't use lazy, you may need to update `SOURCE` path below.
+
 ```bash
 DIR="$HOME/Library/xcodebuild.nvim" && \
   FILE="$DIR/xcodebuild_offline" && \
