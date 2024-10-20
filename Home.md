@@ -82,6 +82,8 @@ develop iOS and macOS apps: [The Complete Guide To iOS & macOS Development In Ne
 
 ## 6. Improve Build Time
 
+Optionally, you can apply [this workaround](https://github.com/wojciech-kulik/xcodebuild.nvim/wiki/Tips-&-Tricks#%EF%B8%8Fimprove-build-time) to improve build time.
+
 &nbsp;
 
 ## 7. Usage
