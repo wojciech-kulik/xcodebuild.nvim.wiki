@@ -1,4 +1,4 @@
-### ✨  All Features
+## ✨  All Features
 
 - [x] Support for iOS, iPadOS, watchOS, tvOS, visionOS, and macOS.
 - [x] Project-based configuration.
@@ -23,7 +23,27 @@
 
 &nbsp;
 
-### 🌳  File Tree Integration
+## ✨  Features Availability
+
+|             | Device (iOS <17) | Device (iOS 17+) | via Network (<17 / 17+) | Simulator | MacOS |
+| :---------: | :--------------: | :--------------: | :---------------------: | :-------: | :---: |
+|    build    |        🛠️        |        ✅        |         ❌ / ✅         |    ✅     |  ✅   |
+| (un)install |        🛠️        |        ✅        |         🛠️ / ✅         |    ✅     |  ❌   |
+|   launch    |        🛠️        |        ✅        |         🛠️ / ✅         |    ✅     |  ✅   |
+|  run tests  |        🛠️        |        ✅        |         ❌ / ✅         |    ✅     |  ✅   |
+|    debug    |        🛠️        |      🔐 🛠️       |           ❌            |    ✅     |  ✅   |
+| debug tests |        ❌        |        ❌        |           ❌            |    ✅     |  ✅   |
+|  app logs   |        🪲        |        🪲        |           ❌            |    ✅     |  🪲   |
+
+🔐 - requires passwordless `sudo` permission for `tools/remote_debugger` script (see below).
+
+🛠️ - available if [pymobiledevice3] is installed.
+
+🪲 - available while debugging.
+
+&nbsp;
+
+## 🌳  File Tree Integration
 
 Xcodebuild.nvim is integrated with [nvim-tree], [neo-tree], and [oil.nvim] to let you manage your
 project and files in a convenient way.
@@ -36,3 +56,11 @@ If you prefer to select targets manually, you can always disable it in the confi
 `integrations.nvim_tree.guess_target` or `integrations.oil_nvim.guess_target`.
 
 https://github.com/wojciech-kulik/xcodebuild.nvim/assets/3128467/ed7d2d2e-eaa4-44ea-a1e6-0027ace4fb97
+
+&nbsp;
+
+## 📦  SPM Development
+
+This plugin supports only applications. However, if you develop Swift Package for one of
+supported platforms, you can easily use this plugin by creating a sample iOS/macOS project in your root
+directory and by adding your package as a dependency.
