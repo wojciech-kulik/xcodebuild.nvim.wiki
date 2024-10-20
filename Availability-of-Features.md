@@ -13,3 +13,11 @@
 🛠️ - available if [pymobiledevice3] is installed.
 
 🪲 - available while debugging.
+
+&nbsp;
+
+📦  SPM Development
+
+This plugin supports only applications. However, if you develop Swift Package for one of
+supported platforms, you can easily use this plugin by creating a sample iOS/macOS project in your root
+directory and by adding your package as a dependency.
