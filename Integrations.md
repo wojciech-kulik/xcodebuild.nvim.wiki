@@ -193,7 +193,7 @@ Global variables that you can use:
 
 &nbsp;
 
-## 🧪  Code Coverage
+## 💯  Code Coverage
 
 <img src="https://github.com/wojciech-kulik/xcodebuild.nvim/blob/main/media/coverage-report.png" style="border-radius: 8px;" alt="xcodebuild.nvim - coverage report" />
 
