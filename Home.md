@@ -70,7 +70,10 @@ make install
 ## 4. Setup Neovim for iOS development
 
 I wrote an article that gathers all the steps required to set up Neovim from scratch to
-develop iOS and macOS apps: [The Complete Guide To iOS & macOS Development In Neovim][ios-guide]. You can also check out the sample Neovim configuration that I prepared for iOS development: [ios-dev-starter-nvim].
+develop iOS and macOS apps: [The Complete Guide To iOS & macOS Development In Neovim][ios-guide]. In the article,
+you'll learn how to set up LSP, linter, formatter, and debugger.
+
+You can also check out the sample Neovim configuration that I prepared for iOS development: [ios-dev-starter-nvim].
 
 &nbsp;
 
