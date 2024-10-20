@@ -67,3 +67,16 @@ Every function is documented and described both in the help and in the code.
 
 **API: ** If you want to use functions directly instead of user commands, then please see
 [xcodebuild.actions](../tree/main/lua/xcodebuild/actions.lua) module.
+
+&nbsp;
+
+**Useful Help Tags**
+
+- `:h xcodebuild`
+- `:h xcodebuild.config`
+- `:h xcodebuild.keys`
+- `:h xcodebuild.tools`
+- `:h xcodebuild.commands`
+- `:h xcodebuild.events`
+- `:h xcodebuild.highlights`
+- `:h xcodebuild.dap`
