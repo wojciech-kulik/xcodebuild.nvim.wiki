@@ -92,6 +92,8 @@ Make sure to open your project's root directory and run `XcodebuildSetup` to con
 The plugin needs several information like project file, scheme, config, device, and test plan to
 run commands.
 
+Once the project is configured you can run `:XcodebuildPicker` to see all available actions.
+
 Remember, that all the information are available in the help `:h xcodebuild`.
 Every function is documented and described both in the help and in the code.
 
