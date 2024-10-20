@@ -100,7 +100,7 @@ You can always clear the console window by calling:
 :lua require("xcodebuild.integrations.dap").clear_console()
 ```
 
-#### Logs without using nvim-dap
+**Logs without using nvim-dap**
 
 If you don't want to use [nvim-dap] you can always print logs directly to your terminal by calling
 (from your root directory):
