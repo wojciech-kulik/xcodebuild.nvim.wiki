@@ -66,4 +66,4 @@ Remember, that all the information are available in the help `:h xcodebuild`.
 Every function is documented and described both in the help and in the code.
 
 **API: ** If you want to use functions directly instead of user commands, then please see
-[xcodebuild.actions](../../tree/main/lua/xcodebuild/actions.lua) module.
+[xcodebuild.actions](../tree/main/lua/xcodebuild/actions.lua) module.
