@@ -20,6 +20,8 @@ return {
 }
 ```
 
+&nbsp;
+
 ### 2. Install external tools
 
 ```shell
