@@ -50,7 +50,9 @@ This allows you to configure passwordless access just for this single file and m
 xcodebuild.nvim. You can even make a local copy if you are worried that the content of this file
 could be changed in the future.
 
-#### Passwordless access to `remote_debugger`
+&nbsp;
+
+**Passwordless access to `remote_debugger`**
 
 You can disable password requirement by updating `/etc/sudoers` file. Make sure to use the command below,
 otherwise you may break your `sudo` command:
@@ -65,7 +67,7 @@ Append this line, but first update the path and the username:
 YOUR_USERNAME ALL = (ALL) NOPASSWD: /Users/YOUR_USERNAME/.local/share/nvim/lazy/xcodebuild.nvim/tools/remote_debugger
 ```
 
-#### Creating a local copy of `remote_debugger`
+**Creating a local copy of `remote_debugger`**
 
 If you don't want to configure the passwordless permission to the file that could be changed in the future,
 you can make a local copy of this script, set your local path in the config `commands.remote_debugger`,
