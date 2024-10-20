@@ -93,7 +93,9 @@
     open_expanded = false,
   },
   integrations = {
-    xcodebuild_offline = false, -- improves build time (requires configuration, see `:h xcodebuild.xcodebuild-offline`)
+    xcodebuild_offline = {
+      enabled = false, -- improves build time (requires configuration, see `:h xcodebuild.xcodebuild-offline`)
+    },
     xcode_build_server = {
       enabled = false, -- run "xcode-build-server config" when scheme changes
     },
