@@ -59,4 +59,14 @@ In case of any issues with, you can try manually providing the configuration fil
 
 - `platform` - check out `lua/xcodebuild/core/constants.lua` for available platforms
 - `destination` - simulator ID
-- `projectFile` / `projectCommand` - can be `xcodeproj` or `xcworkspace`, the main project file that you use
+- `projectile` / `projectCommand` - can be `xcodeproj` or `xcworkspace`, the main project file that you use
+
+&nbsp;
+
+**Tests**
+
+If you encounter issues with test detection, you may want to read this:
+[Test File Search - File Matching][test-file-search].
+
+[test-file-search]: https://github.com/wojciech-kulik/xcodebuild.nvim/discussions/41
+
