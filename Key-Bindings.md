@@ -24,3 +24,8 @@ Available when using suggested key bindings:
 - Press `<cr>` to expand or collapse the current node
 - Press `<tab>` to expand or collapse all classes
 - Press `q` to close the Test Explorer
+
+## 💯  Code Coverage Report
+
+- Press `o` to jump to the file
+- Press `<tab>` or `<cr>` to toggle current node
