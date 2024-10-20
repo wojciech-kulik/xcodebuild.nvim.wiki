@@ -61,6 +61,9 @@ DIR=~/Library/xcodebuild.nvim && \
   sudo bash -c "echo \"$ME ALL = (ALL) NOPASSWD: $FILE\" >> /etc/sudoers"
 ```
 
+Here is the script that will be automatically installed by the command above:  
+https://gist.github.com/wojciech-kulik/d781557dfda72621dedd7c3136db3ce8
+
 &nbsp;
 
 More details about this issue can be found here: [#201](https://github.com/wojciech-kulik/xcodebuild.nvim/issues/201#issuecomment-2423828065)
