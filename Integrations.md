@@ -163,6 +163,50 @@ Global variables that you can use:
 | `vim.g.xcodebuild_test_plan`   | Selected Test Plan (ex. MyAppTests)                |
 | `vim.g.xcodebuild_last_status` | Last build/test status (ex. Build Succeeded [15s]) |
 
+&nbsp;
+
+## 🧪  Code Coverage
+
+<img src="https://github.com/wojciech-kulik/xcodebuild.nvim/blob/main/media/coverage-report.png" style="border-radius: 8px;" alt="xcodebuild.nvim - coverage report" />
+
+Using xcodebuild.nvim you can also check the code coverage after running tests.
+
+1. Make sure that you enabled code coverage for desired targets in your test plan.
+2. Enable code coverage in xcodebuild [config]:
+
+```lua
+code_coverage = {
+  enabled = true,
+}
+```
+
+3. Toggle code coverage `:XcodebuildToggleCodeCoverage` or `:lua require("xcodebuild.actions").toggle_code_coverage(true)`.
+4. Run tests - once they're finished, code coverage should appear on the sidebar with line numbers.
+5. You can jump between code coverage marks using `:XcodebuildJumpToPrevCoverage` and `:XcodebuildJumpToNextCoverage`.
+6. You can also check out the report using `:XcodebuildShowCodeCoverageReport` command.
+
+The plugin sends `XcodebuildCoverageToggled` event that you can use to disable other plugins presenting
+lines on the side bar (like `gitsigns`). Example:
+
+```lua
+vim.api.nvim_create_autocmd("User", {
+  pattern = "XcodebuildCoverageToggled",
+  callback = function(event)
+    local isOn = event.data
+    require("gitsigns").toggle_signs(not isOn)
+  end,
+})
+```
+
+Coverage Report Keys:
+
+| Key              | Description                         |
+| ---------------- | ----------------------------------- |
+| `enter` or `tab` | Expand or collapse the current node |
+| `o`              | Open source file                    |
+
+
+[config]: https://github.com/wojciech-kulik/xcodebuild.nvim/wiki#1-install-the-plugin-using-your-preferred-package-manager
 [nvim-dap]: https://github.com/mfussenegger/nvim-dap
 [nvim-dap-ui]: https://github.com/rcarriga/nvim-dap-ui
 [pymobiledevice3]: https://github.com/doronz88/pymobiledevice3
