@@ -31,7 +31,7 @@ However, it requires a passwordless `sudo` permission for the script.
 > Giving passwordless sudo access to that file, potentially opens a gate for malicious software
 > that could modify the file and run some evil code using `root` account. The best way to protect
 > that file is to create a local copy, change the owner to `root`, and give write permission only
-> to `root`. The same must be applied to the parent directory. The script below does that automatically.
+> to `root`. The same must be applied to the parent directory. The script below does everything automatically.
 
 &nbsp;
 
