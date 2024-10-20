@@ -1,4 +1,4 @@
-## 1. Improve Build Time
+## ⏱️  Improve Build Time
 
 `xcodebuild` CLI tool is slower than Xcode. This sections provides a workaround to improve the build time.
 
