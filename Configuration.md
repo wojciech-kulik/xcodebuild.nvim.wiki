@@ -142,7 +142,7 @@
 
 ### 🎨  Highlights
 
-#### Test File
+Test File
 
 | Highlight Group                     | Description                    |
 | ----------------------------------- | ------------------------------ |
@@ -151,7 +151,7 @@
 | `XcodebuildTestSuccessDurationSign` | Test duration of a passed test |
 | `XcodebuildTestFailureDurationSign` | Test duration of a failed test |
 
-#### Test Explorer
+Test Explorer
 
 | Highlight Group                              | Description                 |
 | -------------------------------------------- | --------------------------- |
@@ -165,7 +165,7 @@
 | `XcodebuildTestExplorerTestNotExecuted`      | Test not executed sign      |
 | `XcodebuildTestExplorerTestPartialExecution` | Not all tests executed sign |
 
-#### Code Coverage (inline)
+Code Coverage (inline)
 
 | Highlight Group                         | Description                          |
 | --------------------------------------- | ------------------------------------ |
@@ -182,7 +182,7 @@
 | `XcodebuildCoverageNotExecutableNumber` | Not executable line - line number    |
 | `XcodebuildCoverageNotExecutableLine`   | Not executable line - code           |
 
-#### Code Coverage (report)
+Code Coverage (report)
 
 | Highlight Group                   | Description                                          |
 | --------------------------------- | ---------------------------------------------------- |
