@@ -77,6 +77,40 @@ and update `/etc/sudoers` accordingly.
 
 **Please remember that you will have to update this file manually if it changes in the future.**
 
+&nbsp;
+
+## 🐛  Application Logs
+
+If you installed [nvim-dap] and [nvim-dap-ui], you can easily track your app logs. The plugin automatically
+sends logs to the `console` window provided by [nvim-dap-ui].
+
+To see **SIMULATOR** logs you don't need to run the debugger. You can just show the `console` and run the app
+(remember that the app must be launched using xcodebuild.nvim).
+
+```
+:lua require("dapui").toggle()
+```
+
+> [!IMPORTANT]
+> Logs printed by `NSLog` will appear only if the debugger is NOT attached.
+
+You can always clear the console window by calling:
+
+```
+:lua require("xcodebuild.integrations.dap").clear_console()
+```
+
+#### Logs without using nvim-dap
+
+If you don't want to use [nvim-dap] you can always print logs directly to your terminal by calling
+(from your root directory):
+
+```bash
+tail -f .nvim/xcodebuild/app_logs.log
+```
+
+This approach works especially well if you are using tmux.
+
 [nvim-dap]: https://github.com/mfussenegger/nvim-dap
 [nvim-dap-ui]: https://github.com/rcarriga/nvim-dap-ui
 [pymobiledevice3]: https://github.com/doronz88/pymobiledevice3
