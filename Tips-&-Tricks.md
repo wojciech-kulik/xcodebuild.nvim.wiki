@@ -13,12 +13,20 @@ used with caution.
 To enable this workaround, set `commands.run_xcodebuild_in_offline_mode`
 to `true` in the configuration.
 
+&nbsp;
+
 > [!WARNING]
 > Keep in mind that disabling access to `developerservices2.apple.com` for
 > `xcodebuild` may cause some issues with the build process. It will disable
 > things like registering devices, capabilities, and other network-related
 > features. Therefore, it's best to use it when you are working just on the
 > code and don't need updating project settings.
+
+> [!CAUTION]
+> Giving passwordless sudo access to that file, potentially opens a gate for malicious software
+> that could modify the file and run some evil code using `root` account. The best way to protect
+> that file is to create a local copy, change the owner to `root` and give write permission only
+> to root. Below you will find instructions on how to do that.
 
 &nbsp;
 
