@@ -1,4 +1,4 @@
-## 🔬  Debugger Configuration
+## 🔬  Debugger (nvim-dap + codelldb)
 
 [nvim-dap] plugin lets you debug applications like in any other IDE. On top of that [nvim-dap-ui]
 extension will present for you all panels with stack, breakpoints, variables, logs, etc.
