@@ -67,20 +67,20 @@ make install
 
 &nbsp;
 
-## 4. Setup Neovim For iOS Development
+## 4. Setup Neovim for iOS development
 
 I wrote an article that gathers all the steps required to set up Neovim from scratch to
 develop iOS and macOS apps: [The Complete Guide To iOS & macOS Development In Neovim][ios-guide]. You can also check out the sample Neovim configuration that I prepared for iOS development: [ios-dev-starter-nvim].
 
 &nbsp;
 
-## 5. Configure Integrations
+## 5. Configure integrations
 
 [Here][integrations] you can find all available integrations. Pick which one you want to use and configure them.
 
 &nbsp;
 
-## 6. Improve Build Time
+## 6. Improve build time
 
 Optionally, you can apply [this workaround](https://github.com/wojciech-kulik/xcodebuild.nvim/wiki/Tips-&-Tricks#%EF%B8%8Fimprove-build-time) to improve build time.
 
