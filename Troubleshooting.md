@@ -5,6 +5,26 @@
 
 &nbsp;
 
+**Steps to fix basic issues**
+
+1. Go to your project root.
+1. Remove `buildServer.json`
+1. Open your project in Xcode.
+1. Run clean build (CMD+Shift+K, CMD+B)
+1. Make sure that `xcode-build-server` is installed via Homebrew (`which xcode-build-server`).
+1. Run in terminal: 
+    ```bash
+    xcode-build-server config -project <Project>.xcodeproj -scheme "<your scheme>"
+    or
+    xcode-build-server config -workspace <Project>.xcworkspace -scheme "<your scheme>"
+    ```
+1. Make sure that `buildServer.json` contains correct information.
+1. Open project in Neovim.
+1. Run `:LspInfo`.
+1. Confirm that the LSP is attached and the root directory is correctly detected.
+
+&nbsp;
+
 **Configuration**
 
 Processing the project configuration is a very complex task that relies on parsing multiple crazy outputs
