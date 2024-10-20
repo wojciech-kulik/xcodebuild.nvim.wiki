@@ -41,8 +41,8 @@ Set `commands.run_xcodebuild_in_offline_mode` to `true` in the configuration.
 👉 Create a local copy of `xcodebuild_offline`
 
 To protect the script from being modified by some malicious software, 
-make a local copy of this script, and set your local path in the config 
-`commands.xcodebuild_offline`.
+make a local copy of `~/.local/share/nvim/lazy/xcodebuild.nvim/tools/xcodebuild_offline`, 
+and set the new path in the config `commands.xcodebuild_offline`.
 
 Please remember that you will have to update this file manually if it
 changes in the future.
