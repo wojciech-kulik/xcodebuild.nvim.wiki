@@ -51,4 +51,16 @@ changes in the future.
 
 &nbsp;
 
+👉 Protecting the local copy
+
+If you want even more protection, you can limit modifications of that file to the root user only by setting:
+```bash
+chmod 755 /path/to/local/copy
+sudo chown root /path/to/local/copy
+```
+
+However, don't do it with the original file, because lazy might not be able to update the plugin then.
+
+&nbsp;
+
 More details about this issue can be found here: [#201](https://github.com/wojciech-kulik/xcodebuild.nvim/issues/201#issuecomment-2423828065)
