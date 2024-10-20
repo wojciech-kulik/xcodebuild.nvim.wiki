@@ -1,6 +1,6 @@
 ## ⏱️  Improve Build Time
 
-**This feature is not merged yet! See #202.**
+**This feature is not merged yet! See [#202](https://github.com/wojciech-kulik/xcodebuild.nvim/pull/202).**
 
 `xcodebuild` CLI tool is slower than Xcode. This section provides a workaround to improve the build time.
 
