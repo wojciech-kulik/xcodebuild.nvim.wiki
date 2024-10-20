@@ -42,7 +42,9 @@ However, it requires a passwordless `sudo` permission for the script.
 Update your config with: 
 ```lua
 integrations = {
-  xcodebuild_offline = true,
+  xcodebuild_offline = {
+    enabled = true,
+  },
 }
 ```
 
