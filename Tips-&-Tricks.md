@@ -42,7 +42,7 @@ However, it requires a passwordless `sudo` permission for the script.
 Update your config with: 
 ```lua
 integrations = {
-  xcodebuild_offline = "~/Library/xcodebuild.nvim/xcodebuild_offline",
+  xcodebuild_offline = true,
 }
 ```
 
