@@ -55,3 +55,14 @@ You can also check out the sample Neovim configuration that I prepared for iOS d
 
 [ios-guide]: https://wojciechkulik.pl/ios/the-complete-guide-to-ios-macos-development-in-neovim
 [ios-dev-starter-nvim]: https://github.com/wojciech-kulik/ios-dev-starter-nvim
+
+&nbsp;
+
+### 4. Usage
+
+Make sure to open your project's root directory and run `XcodebuildSetup` to configure it.
+The plugin needs several information like project file, scheme, config, device, and test plan to
+run commands.
+
+Remember, that all the information are available in the help `:h xcodebuild`.
+Every function is documented and described both in the help and in the code.
