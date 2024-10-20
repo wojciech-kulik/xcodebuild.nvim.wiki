@@ -40,3 +40,18 @@ make install
 ```
 
 [lazy.nvim]: https://github.com/folke/lazy.nvim
+
+&nbsp;
+
+### 3. Setup Neovim For iOS Development
+
+I wrote an article that gathers all the steps required to set up Neovim from scratch to
+develop iOS and macOS apps:
+
+[The Complete Guide To iOS & macOS Development In Neovim][ios-guide]
+
+You can also check out the sample Neovim configuration that I prepared for iOS development:
+[ios-dev-starter-nvim]
+
+[ios-guide]: https://wojciechkulik.pl/ios/the-complete-guide-to-ios-macos-development-in-neovim
+[ios-dev-starter-nvim]: https://github.com/wojciech-kulik/ios-dev-starter-nvim
