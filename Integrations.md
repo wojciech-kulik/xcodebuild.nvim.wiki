@@ -113,9 +113,60 @@ tail -f .nvim/xcodebuild/app_logs.log
 
 This approach works especially well if you are using tmux.
 
+&nbsp;
+
+## 🚥  Lualine Integration
+
+You can also integrate this plugin with [lualine.nvim].
+
+<img src="https://github.com/wojciech-kulik/xcodebuild.nvim/blob/main/media/lualine.png" style="border-radius: 8px;" alt="xcodebuild.nvim - lualine" height="70" />
+
+```lua
+local function xcodebuild_device()
+  if vim.g.xcodebuild_platform == "macOS" then
+    return " macOS"
+  end
+
+  local deviceIcon = ""
+  if vim.g.xcodebuild_platform:match("watch") then
+    deviceIcon = "􀟤"
+  elseif vim.g.xcodebuild_platform:match("tv") then
+    deviceIcon = "􀡴 "
+  elseif vim.g.xcodebuild_platform:match("vision") then
+    deviceIcon = "􁎖 "
+  end
+
+  if vim.g.xcodebuild_os then
+    return deviceIcon .. " " .. vim.g.xcodebuild_device_name .. " (" .. vim.g.xcodebuild_os .. ")"
+  end
+
+  return deviceIcon .. " " .. vim.g.xcodebuild_device_name
+end
+
+------
+
+lualine_x = {
+  { "' ' .. vim.g.xcodebuild_last_status", color = { fg = "Gray" } },
+  { "'󰙨 ' .. vim.g.xcodebuild_test_plan", color = { fg = "#a6e3a1", bg = "#161622" } },
+  { xcodebuild_device, color = { fg = "#f9e2af", bg = "#161622" } },
+},
+```
+
+Global variables that you can use:
+
+| Variable                       | Description                                        |
+| ------------------------------ | -------------------------------------------------- |
+| `vim.g.xcodebuild_device_name` | Device name (ex. iPhone 15 Pro)                    |
+| `vim.g.xcodebuild_os`          | OS version (ex. 16.4)                              |
+| `vim.g.xcodebuild_platform`    | Device platform (ex. iPhone Simulator)             |
+| `vim.g.xcodebuild_scheme`      | Selected project scheme (ex. MyApp)                |
+| `vim.g.xcodebuild_test_plan`   | Selected Test Plan (ex. MyAppTests)                |
+| `vim.g.xcodebuild_last_status` | Last build/test status (ex. Build Succeeded [15s]) |
+
 [nvim-dap]: https://github.com/mfussenegger/nvim-dap
 [nvim-dap-ui]: https://github.com/rcarriga/nvim-dap-ui
 [pymobiledevice3]: https://github.com/doronz88/pymobiledevice3
 [pymobiledevice3-details]: https://github.com/doronz88/pymobiledevice3/blob/master/misc/RemoteXPC.md#trusted-tunnel
 [codelldb]: https://github.com/vadimcn/codelldb
 [codelldb-download]: https://github.com/vadimcn/codelldb/releases
+[lualine.nvim]: https://github.com/nvim-lualine/lualine.nvim
