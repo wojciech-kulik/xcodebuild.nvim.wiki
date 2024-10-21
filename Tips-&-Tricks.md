@@ -57,12 +57,7 @@ DIR="$HOME/Library/xcodebuild.nvim" && \
   FILE="$DIR/xcodebuild_offline" && \
   SOURCE="$HOME/.local/share/nvim/lazy/xcodebuild.nvim/tools/xcodebuild_offline" && \
   ME="$(whoami)" && \
-  mkdir -p "$DIR" && \
-  cp "$SOURCE" "$FILE" && \
-  chmod 755 "$FILE" && \
-  sudo chown root "$FILE" && \
-  chmod 755 "$DIR" && \
-  sudo chown root "$DIR" && \
+  sudo install -m 755 -o root -D "$SOURCE" "$FILE" && \
   sudo bash -c "echo \"$ME ALL = (ALL) NOPASSWD: $FILE\" >> /etc/sudoers"
 ```
 
