@@ -112,12 +112,6 @@ Every function is documented and described both in the help and in the code.
 - `:h xcodebuild.highlights`
 - `:h xcodebuild.dap`
 
-&nbsp;
-
-> [!TIP] 
-> I haven't finished moving all things here, so don't forget to also check out 
-> [Tips & Tricks](https://github.com/wojciech-kulik/xcodebuild.nvim/discussions/categories/tips-tricks) 🤩
-
 [lazy.nvim]: https://github.com/folke/lazy.nvim
 [ios-guide]: https://wojciechkulik.pl/ios/the-complete-guide-to-ios-macos-development-in-neovim
 [ios-dev-starter-nvim]: https://github.com/wojciech-kulik/ios-dev-starter-nvim
