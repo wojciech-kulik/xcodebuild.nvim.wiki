@@ -235,7 +235,7 @@ The code will be automatically formatted on save event 🔥.
 
 ## 👮‍♂️  SwiftLint
 
-Usually, you will also need some linter to detect common issues. You can easily integrate SwiftLint using [nvim-lint] plugin.  
+Usually, you also need some linter to detect common issues. You can easily integrate SwiftLint using [nvim-lint] plugin.  
 
 Here is a sample config:
 
