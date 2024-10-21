@@ -63,10 +63,7 @@ That's why the plugin provides a small script ([tools/remote_debugger](./tools/r
 that wraps the only two operations requiring `sudo` (starting a secure tunnel and closing it).
 
 This allows you to configure passwordless access just for this single file and make it work with
-xcodebuild.nvim. You can even make a local copy if you are worried that the content of this file
-could be changed in the future.
-
-&nbsp;
+xcodebuild.nvim.
 
 > [!CAUTION]
 > Giving passwordless sudo access to that file, potentially opens a gate for malicious software
