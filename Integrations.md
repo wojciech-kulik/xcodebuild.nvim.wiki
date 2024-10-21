@@ -302,11 +302,89 @@ Run `:XcodebuildFailingSnapshots` to see the list.
 
 <img src="https://github.com/wojciech-kulik/xcodebuild.nvim/blob/main/media/snapshots.png" style="border-radius: 8px;" alt="xcodebuild.nvim - snapshot testing" />
 
+&nbsp;
+
+## 💫  Fidget
+
+Below you can find a sample configuration that intercepts xcodebuild.nvim events and sends them to [fidget.nvim](https://github.com/j-hui/fidget.nvim).
+
+```lua
+return {
+  "j-hui/fidget.nvim",
+  event = "VeryLazy",
+  config = function()
+    local fidget = require("fidget")
+    fidget.setup({
+      notification = {
+        window = {
+          normal_hl = "String", -- Base highlight group in the notification window
+          winblend = 0, -- Background color opacity in the notification window
+          border = "rounded", -- Border around the notification window
+          zindex = 45, -- Stacking priority of the notification window
+          max_width = 0, -- Maximum width of the notification window
+          max_height = 0, -- Maximum height of the notification window
+          x_padding = 1, -- Padding from right edge of window boundary
+          y_padding = 1, -- Padding from bottom edge of window boundary
+          align = "bottom", -- How to align the notification window
+          relative = "editor", -- What the notification window position is relative to
+        },
+      },
+    })
+  end,
+}
+```
+
+Top of the file with xcodebuild.nvim config:
+```lua
+local progress_handle
+```
+
+xcodebuild.nvim setup options:
+
+```lua
+show_build_progress_bar = false,
+logs = {
+  notify = function(message, severity)
+    local fidget = require("fidget")
+    if progress_handle then
+      progress_handle.message = message
+      if not message:find("Loading") then
+        progress_handle:finish()
+        progress_handle = nil
+        if vim.trim(message) ~= "" then
+          fidget.notify(message, severity)
+        end
+      end
+    else
+      fidget.notify(message, severity)
+    end
+  end,
+  notify_progress = function(message)
+    local progress = require("fidget.progress")
+
+    if progress_handle then
+      progress_handle.title = ""
+      progress_handle.message = message
+    else
+      progress_handle = progress.handle.create({
+        message = message,
+        lsp_client = { name = "xcodebuild.nvim" },
+      })
+    end
+  end,
+},
+```
+
+Demo:
+
+https://github.com/wojciech-kulik/xcodebuild.nvim/assets/3128467/ab085ce9-ad9c-4b54-87d1-32fed4d1096f
+
+> [!TIP]
+> Key messages like build/test finished are published as notifications, so if you miss one, you can check out `:Fidget history`.
+
 
 
 [config]: https://github.com/wojciech-kulik/xcodebuild.nvim/wiki#1-install-the-plugin-using-your-preferred-package-manager
-
-
 [nvim-tree]: https://github.com/nvim-tree/nvim-tree.lua
 [neo-tree]: https://github.com/nvim-neo-tree/neo-tree.nvim
 [oil.nvim]: https://github.com/stevearc/oil.nvim
@@ -319,3 +397,4 @@ Run `:XcodebuildFailingSnapshots` to see the list.
 [lualine.nvim]: https://github.com/nvim-lualine/lualine.nvim
 [swift-snapshot-testing]: https://github.com/pointfreeco/swift-snapshot-testing
 [Trouble]: https://github.com/folke/trouble.nvim
+[fidget.nvim]: https://github.com/j-hui/fidget.nvim
