@@ -384,7 +384,7 @@ https://github.com/wojciech-kulik/xcodebuild.nvim/assets/3128467/ab085ce9-ad9c-4
 
 
 
-[config]: https://github.com/wojciech-kulik/xcodebuild.nvim/wiki#1-install-the-plugin-using-your-preferred-package-manager
+[config]: https://github.com/wojciech-kulik/xcodebuild.nvim/wiki#2-install-plugin
 [nvim-tree]: https://github.com/nvim-tree/nvim-tree.lua
 [neo-tree]: https://github.com/nvim-neo-tree/neo-tree.nvim
 [oil.nvim]: https://github.com/stevearc/oil.nvim
