@@ -59,7 +59,7 @@ Xcodebuild.nvim uses [pymobiledevice3] to establish a special trusted tunnel tha
 is later used for debugging. However, this operation requires `sudo` ([more details][pymobiledevice3-details]).
 
 Showing a pop-up to enter a password every time you run a debugger would be quite annoying.
-That's why the plugin provides a small script ([tools/remote_debugger](./tools/remote_debugger))
+That's why the plugin provides a small script ([tools/remote_debugger](../tree/main/tools/remote_debugger))
 that wraps the only two operations requiring `sudo` (starting a secure tunnel and closing it).
 
 This allows you to configure passwordless access just for this single file and make it work with
