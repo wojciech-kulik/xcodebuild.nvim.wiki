@@ -14,6 +14,72 @@ https://github.com/wojciech-kulik/xcodebuild.nvim/assets/3128467/ed7d2d2e-eaa4-4
 
 &nbsp;
 
+## 🚦  Trouble
+
+If you like to have a nice panel with issues you can try [Trouble] plugin. Xcodebuild.nvim adds all errors and warnings to the quickfix list, so you can just open Trouble in `quickfix` mode and you should be able to see all issues.
+
+<img width="998" alt="image" src="https://github.com/wojciech-kulik/xcodebuild.nvim/assets/3128467/17563269-cae0-4776-b43a-f6a6c6b670ae">  
+
+You can also configure it to appear automatically on build/test failure:
+
+```lua
+vim.api.nvim_create_autocmd("User", {
+  pattern = { "XcodebuildBuildFinished", "XcodebuildTestsFinished" },
+  callback = function(event)
+    if event.data.cancelled then
+      return
+    end
+
+    if event.data.success then
+      require("trouble").close()
+    elseif not event.data.failedCount or event.data.failedCount > 0 then
+      if next(vim.fn.getqflist()) then
+        require("trouble").open("quickfix")
+      else
+        require("trouble").close()
+      end
+
+      require("trouble").refresh()
+    end
+  end,
+})
+```
+
+Plugin config:  
+
+```lua
+return {
+  "folke/trouble.nvim",
+  dependencies = { "nvim-tree/nvim-web-devicons" },
+  event = { "BufReadPre", "BufNewFile" },
+  keys = {
+    { "<leader>tt", "<cmd>Trouble quickfix toggle<cr>", { desc = "Open a quickfix" } },
+  },
+
+  opts = {},
+  config = function()
+    require("trouble").setup({
+      auto_open = false,
+      auto_close = false,
+      auto_preview = true,
+      auto_jump = false,
+      mode = "quickfix",
+      severity = vim.diagnostic.severity.ERROR,
+      cycle_results = false,
+    })
+  end,
+}
+```
+
+Additionally, you can add extra bindings to easily jump between issues across the whole project:
+
+```lua
+vim.keymap.set("n", "<A-d>", "<cmd>silent cc | silent cn<cr>zz", { desc = "Jump to next issue" })
+vim.keymap.set("n", "<A-s>", "<cmd>silent cc | silent cp<cr>zz", { desc = "Jump to previous issue" })
+```
+
+&nbsp;
+
 ## 🔬  Debugger
 
 [nvim-dap] plugin lets you debug applications like in any other IDE. On top of that [nvim-dap-ui]
@@ -252,3 +318,4 @@ Run `:XcodebuildFailingSnapshots` to see the list.
 [codelldb-download]: https://github.com/vadimcn/codelldb/releases
 [lualine.nvim]: https://github.com/nvim-lualine/lualine.nvim
 [swift-snapshot-testing]: https://github.com/pointfreeco/swift-snapshot-testing
+[Trouble]: https://github.com/folke/trouble.nvim
