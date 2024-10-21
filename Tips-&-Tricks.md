@@ -85,7 +85,7 @@ More details about this issue can be found here: [#201](https://github.com/wojci
 
 &nbsp;
 
-## 🔄  Automatically Refresh Files
+## 🔄  Auto Refresh Files
 
 If you switch between Neovim and Xcode you will most likely want to have a feature that automatically refreshes changed files.
 
