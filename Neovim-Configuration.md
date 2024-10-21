@@ -198,7 +198,7 @@ Once all steps are finished, you should be able to open your project in Neovim a
 
 &nbsp;
 
-## 👨‍🎓 SwiftFormat
+## 👨‍🎓  SwiftFormat
 
 SwiftFormat is a very popular tool to keep formatting consistent across the project. You can easily integrate it with Neovim by using [conform.nvim] plugin.  
 
