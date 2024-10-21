@@ -222,3 +222,13 @@ If you want to try out new features from sourcekit-lsp, you need to switch to Sw
     ```
 7. Clean & build the project from Xcode.
 8. Open project in Neovim as usual. New features like smart rename should be available.
+
+&nbsp;
+
+## 🔥  Hot Reload
+
+In Neovim you can't use SwiftUI previews.  
+However, you can integrate tools that add a hot reload feature for iOS apps. Here are two essential tools that you need:
+
+- https://github.com/johnno1962/InjectionIII
+- https://github.com/krzysztofzablocki/Inject
