@@ -68,42 +68,37 @@ could be changed in the future.
 
 &nbsp;
 
-**Passwordless access to `remote_debugger`**
+> [!CAUTION]
+> Giving passwordless sudo access to that file, potentially opens a gate for malicious software
+> that could modify the file and run some evil code using `root` account. The best way to protect
+> that file is to create a local copy, change the owner to `root`, and give write permission only
+> to `root`. The same must be applied to the parent directory. The script below automatically secures
+> the file.
 
-You can disable password requirement by updating `/etc/sudoers` file. Make sure to use the command below,
-otherwise you may break your `sudo` command:
+&nbsp;
 
-```shell
-sudo visudo -f /etc/sudoers
-```
+👉 Enable integration
 
-Append this line, but first update the path and the username:
-
-```
-YOUR_USERNAME ALL = (ALL) NOPASSWD: /Users/YOUR_USERNAME/.local/share/nvim/lazy/xcodebuild.nvim/tools/remote_debugger
+Update your config with:
+```lua
+integrations = {
+  pymobiledevice = {
+    enabled = true,
+  },
+}
 ```
 
 &nbsp;
 
-**Creating a local copy of `remote_debugger`**
+👉 Run the following command to install & protect the script
 
-If you don't want to configure the passwordless permission to the file that could be changed in the future,
-you can make a local copy of this script, set your local path in the config `commands.remote_debugger`,
-and update `/etc/sudoers` accordingly.
-
-**Please remember that you will have to update this file manually if it changes in the future.**
-
-&nbsp;
-
-**Protecting the local copy**
-
-If you want even more protection, you can limit modifications of that file to the root user only by setting:
 ```bash
-chmod 755 /path/to/local/copy
-sudo chown root /path/to/local/copy
+DEST="$HOME/Library/xcodebuild.nvim/remote_debugger" && \
+  SOURCE="$HOME/.local/share/nvim/lazy/xcodebuild.nvim/tools/remote_debugger" && \
+  ME="$(whoami)" && \
+  sudo install -m 755 -o root -D "$SOURCE" "$DEST" && \
+  sudo bash -c "echo \"$ME ALL = (ALL) NOPASSWD: $DEST\" >> /etc/sudoers"
 ```
-
-However, don't do it with the original file, because lazy might not be able to update the plugin then.
 
 &nbsp;
 
