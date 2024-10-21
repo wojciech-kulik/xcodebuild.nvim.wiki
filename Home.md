@@ -24,7 +24,7 @@ Below is a list of all dependencies. However, you don't have to install all of t
 
 &nbsp;
 
-## 2. Install the plugin using your preferred package manager
+## 2. Install plugin
 
 💤 [lazy.nvim]
 
