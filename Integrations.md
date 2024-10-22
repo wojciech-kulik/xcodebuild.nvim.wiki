@@ -14,72 +14,6 @@ https://github.com/wojciech-kulik/xcodebuild.nvim/assets/3128467/ed7d2d2e-eaa4-4
 
 &nbsp;
 
-## 🚦  Trouble
-
-If you like to have a nice panel with issues you can try [Trouble] plugin. Xcodebuild.nvim adds all errors and warnings to the quickfix list, so you can just open Trouble in `quickfix` mode and you should be able to see all issues.
-
-<img width="998" alt="image" src="https://github.com/wojciech-kulik/xcodebuild.nvim/assets/3128467/17563269-cae0-4776-b43a-f6a6c6b670ae">  
-
-You can also configure it to appear automatically on build/test failure:
-
-```lua
-vim.api.nvim_create_autocmd("User", {
-  pattern = { "XcodebuildBuildFinished", "XcodebuildTestsFinished" },
-  callback = function(event)
-    if event.data.cancelled then
-      return
-    end
-
-    if event.data.success then
-      require("trouble").close()
-    elseif not event.data.failedCount or event.data.failedCount > 0 then
-      if next(vim.fn.getqflist()) then
-        require("trouble").open("quickfix")
-      else
-        require("trouble").close()
-      end
-
-      require("trouble").refresh()
-    end
-  end,
-})
-```
-
-Plugin config:  
-
-```lua
-return {
-  "folke/trouble.nvim",
-  dependencies = { "nvim-tree/nvim-web-devicons" },
-  event = { "BufReadPre", "BufNewFile" },
-  keys = {
-    { "<leader>tt", "<cmd>Trouble quickfix toggle<cr>", { desc = "Open a quickfix" } },
-  },
-
-  opts = {},
-  config = function()
-    require("trouble").setup({
-      auto_open = false,
-      auto_close = false,
-      auto_preview = true,
-      auto_jump = false,
-      mode = "quickfix",
-      severity = vim.diagnostic.severity.ERROR,
-      cycle_results = false,
-    })
-  end,
-}
-```
-
-Additionally, you can add extra bindings to easily jump between issues across the whole project:
-
-```lua
-vim.keymap.set("n", "<A-d>", "<cmd>silent cc | silent cn<cr>zz", { desc = "Jump to next issue" })
-vim.keymap.set("n", "<A-s>", "<cmd>silent cc | silent cp<cr>zz", { desc = "Jump to previous issue" })
-```
-
-&nbsp;
-
 ## 🔬  Debugger
 
 [nvim-dap] plugin lets you debug applications like in any other IDE. On top of that [nvim-dap-ui]
@@ -165,29 +99,6 @@ DEST="$HOME/Library/xcodebuild.nvim/remote_debugger" && \
 
 &nbsp;
 
-## 🐛  Application Logs
-
-If you installed [nvim-dap] and [nvim-dap-ui], you can easily track your app logs. The plugin automatically
-sends logs to the `console` window provided by [nvim-dap-ui].
-
-To see **SIMULATOR** logs you don't need to run the debugger. You can just show the `console` and run the app
-(remember that the app must be launched using xcodebuild.nvim).
-
-```
-:lua require("dapui").toggle()
-```
-
-> [!IMPORTANT]
-> Logs printed by `NSLog` will appear only if the debugger is NOT attached.
-
-You can always clear the console window by calling:
-
-```
-:lua require("xcodebuild.integrations.dap").clear_console()
-```
-
-&nbsp;
-
 **Logs without using nvim-dap**
 
 If you don't want to use [nvim-dap] you can always print logs directly to your terminal by calling
@@ -198,6 +109,72 @@ tail -f .nvim/xcodebuild/app_logs.log
 ```
 
 This approach works especially well if you are using tmux.
+
+&nbsp;
+
+## 🚦  Trouble
+
+If you like to have a nice panel with issues you can try [Trouble] plugin. Xcodebuild.nvim adds all errors and warnings to the quickfix list, so you can just open Trouble in `quickfix` mode and you should be able to see all issues.
+
+<img width="998" alt="image" src="https://github.com/wojciech-kulik/xcodebuild.nvim/assets/3128467/17563269-cae0-4776-b43a-f6a6c6b670ae">  
+
+You can also configure it to appear automatically on build/test failure:
+
+```lua
+vim.api.nvim_create_autocmd("User", {
+  pattern = { "XcodebuildBuildFinished", "XcodebuildTestsFinished" },
+  callback = function(event)
+    if event.data.cancelled then
+      return
+    end
+
+    if event.data.success then
+      require("trouble").close()
+    elseif not event.data.failedCount or event.data.failedCount > 0 then
+      if next(vim.fn.getqflist()) then
+        require("trouble").open("quickfix")
+      else
+        require("trouble").close()
+      end
+
+      require("trouble").refresh()
+    end
+  end,
+})
+```
+
+Plugin config:  
+
+```lua
+return {
+  "folke/trouble.nvim",
+  dependencies = { "nvim-tree/nvim-web-devicons" },
+  event = { "BufReadPre", "BufNewFile" },
+  keys = {
+    { "<leader>tt", "<cmd>Trouble quickfix toggle<cr>", { desc = "Open a quickfix" } },
+  },
+
+  opts = {},
+  config = function()
+    require("trouble").setup({
+      auto_open = false,
+      auto_close = false,
+      auto_preview = true,
+      auto_jump = false,
+      mode = "quickfix",
+      severity = vim.diagnostic.severity.ERROR,
+      cycle_results = false,
+    })
+  end,
+}
+```
+
+Additionally, you can add extra bindings to easily jump between issues across the whole project:
+
+```lua
+vim.keymap.set("n", "<A-d>", "<cmd>silent cc | silent cn<cr>zz", { desc = "Jump to next issue" })
+vim.keymap.set("n", "<A-s>", "<cmd>silent cc | silent cp<cr>zz", { desc = "Jump to previous issue" })
+```
 
 &nbsp;
 
@@ -328,6 +305,29 @@ https://github.com/wojciech-kulik/xcodebuild.nvim/assets/3128467/ab085ce9-ad9c-4
 
 > [!TIP]
 > Key messages like build/test finished are published as notifications, so if you miss one, you can check out `:Fidget history`.
+
+&nbsp;
+
+## 🐛  Application Logs
+
+If you installed [nvim-dap] and [nvim-dap-ui], you can easily track your app logs. The plugin automatically
+sends logs to the `console` window provided by [nvim-dap-ui].
+
+To see **SIMULATOR** logs you don't need to run the debugger. You can just show the `console` and run the app
+(remember that the app must be launched using xcodebuild.nvim).
+
+```
+:lua require("dapui").toggle()
+```
+
+> [!IMPORTANT]
+> Logs printed by `NSLog` will appear only if the debugger is NOT attached.
+
+You can always clear the console window by calling:
+
+```
+:lua require("xcodebuild.integrations.dap").clear_console()
+```
 
 &nbsp;
 
