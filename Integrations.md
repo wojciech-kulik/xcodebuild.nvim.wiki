@@ -251,59 +251,6 @@ Global variables that you can use:
 
 &nbsp;
 
-## 💯  Code Coverage
-
-<img src="https://github.com/wojciech-kulik/xcodebuild.nvim/blob/main/media/coverage-report.png" style="border-radius: 8px;" alt="xcodebuild.nvim - coverage report" />
-
-Using xcodebuild.nvim you can also check the code coverage after running tests.
-
-1. Make sure that you enabled code coverage for desired targets in your test plan.
-2. Enable code coverage in xcodebuild [config]:
-
-```lua
-code_coverage = {
-  enabled = true,
-}
-```
-
-3. Toggle code coverage `:XcodebuildToggleCodeCoverage` or `:lua require("xcodebuild.actions").toggle_code_coverage(true)`.
-4. Run tests - once they're finished, code coverage should appear on the sidebar with line numbers.
-5. You can jump between code coverage marks using `:XcodebuildJumpToPrevCoverage` and `:XcodebuildJumpToNextCoverage`.
-6. You can also check out the report using `:XcodebuildShowCodeCoverageReport` command.
-
-The plugin sends `XcodebuildCoverageToggled` event that you can use to disable other plugins presenting
-lines on the side bar (like `gitsigns`). Example:
-
-```lua
-vim.api.nvim_create_autocmd("User", {
-  pattern = "XcodebuildCoverageToggled",
-  callback = function(event)
-    local isOn = event.data
-    require("gitsigns").toggle_signs(not isOn)
-  end,
-})
-```
-
-Coverage Report Keys:
-
-| Key              | Description                         |
-| ---------------- | ----------------------------------- |
-| `enter` or `tab` | Expand or collapse the current node |
-| `o`              | Open source file                    |
-
-&nbsp;
-
-## 📸  Snapshot Tests Preview
-
-This plugin offers a nice list of failing snapshot tests. For each test it generates a preview image
-combining reference, failure, and difference images into one. It works with [swift-snapshot-testing] library.
-
-Run `:XcodebuildFailingSnapshots` to see the list.
-
-<img src="https://github.com/wojciech-kulik/xcodebuild.nvim/blob/main/media/snapshots.png" style="border-radius: 8px;" alt="xcodebuild.nvim - snapshot testing" />
-
-&nbsp;
-
 ## 💫  Fidget
 
 Below you can find a sample configuration that intercepts xcodebuild.nvim events and sends them to [fidget.nvim](https://github.com/j-hui/fidget.nvim).
@@ -382,7 +329,58 @@ https://github.com/wojciech-kulik/xcodebuild.nvim/assets/3128467/ab085ce9-ad9c-4
 > [!TIP]
 > Key messages like build/test finished are published as notifications, so if you miss one, you can check out `:Fidget history`.
 
+&nbsp;
 
+## 💯  Code Coverage
+
+<img src="https://github.com/wojciech-kulik/xcodebuild.nvim/blob/main/media/coverage-report.png" style="border-radius: 8px;" alt="xcodebuild.nvim - coverage report" />
+
+Using xcodebuild.nvim you can also check the code coverage after running tests.
+
+1. Make sure that you enabled code coverage for desired targets in your test plan.
+2. Enable code coverage in xcodebuild [config]:
+
+```lua
+code_coverage = {
+  enabled = true,
+}
+```
+
+3. Toggle code coverage `:XcodebuildToggleCodeCoverage` or `:lua require("xcodebuild.actions").toggle_code_coverage(true)`.
+4. Run tests - once they're finished, code coverage should appear on the sidebar with line numbers.
+5. You can jump between code coverage marks using `:XcodebuildJumpToPrevCoverage` and `:XcodebuildJumpToNextCoverage`.
+6. You can also check out the report using `:XcodebuildShowCodeCoverageReport` command.
+
+The plugin sends `XcodebuildCoverageToggled` event that you can use to disable other plugins presenting
+lines on the side bar (like `gitsigns`). Example:
+
+```lua
+vim.api.nvim_create_autocmd("User", {
+  pattern = "XcodebuildCoverageToggled",
+  callback = function(event)
+    local isOn = event.data
+    require("gitsigns").toggle_signs(not isOn)
+  end,
+})
+```
+
+Coverage Report Keys:
+
+| Key              | Description                         |
+| ---------------- | ----------------------------------- |
+| `enter` or `tab` | Expand or collapse the current node |
+| `o`              | Open source file                    |
+
+&nbsp;
+
+## 📸  Snapshot Tests Preview
+
+This plugin offers a nice list of failing snapshot tests. For each test it generates a preview image
+combining reference, failure, and difference images into one. It works with [swift-snapshot-testing] library.
+
+Run `:XcodebuildFailingSnapshots` to see the list.
+
+<img src="https://github.com/wojciech-kulik/xcodebuild.nvim/blob/main/media/snapshots.png" style="border-radius: 8px;" alt="xcodebuild.nvim - snapshot testing" />
 
 [config]: https://github.com/wojciech-kulik/xcodebuild.nvim/wiki#2-install-plugin
 [nvim-tree]: https://github.com/nvim-tree/nvim-tree.lua
