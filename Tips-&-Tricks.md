@@ -238,4 +238,4 @@ However, you can integrate tools that add a hot reload feature for iOS apps. Her
 ## 🐞  View Hierarchy
 
 There is no easy way to debug view hierarchy outside of Xcode.  
-However, there is a paid alternative. If you are interested, check out this issue: #213.
+However, there is a paid alternative. If you are interested, check out this issue: [#213](https://github.com/wojciech-kulik/xcodebuild.nvim/issues/213).
