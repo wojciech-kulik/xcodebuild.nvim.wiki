@@ -232,3 +232,10 @@ However, you can integrate tools that add a hot reload feature for iOS apps. Her
 
 - https://github.com/johnno1962/InjectionIII
 - https://github.com/krzysztofzablocki/Inject
+
+&nbsp;
+
+## 🐞  View Hierarchy
+
+There is no easy way to debug view hierarchy outside of Xcode.  
+However, there is a paid alternative. If you are interested, check out this issue: #213.
