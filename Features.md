@@ -1,6 +1,7 @@
 ## ✨  All Features
 
 - [x] Support for iOS, iPadOS, watchOS, tvOS, visionOS, and macOS.
+- [x] Support for Swift Packages (building & testing).
 - [x] Project-based configuration.
 - [x] Project Manager to deal with project files without using Xcode.
 - [x] Test Explorer to visually present a tree with all tests and results.
