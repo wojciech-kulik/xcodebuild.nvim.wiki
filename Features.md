@@ -43,11 +43,11 @@
 
 &nbsp;
 
-## 📦  SPM Development
+## 📦  Swift Package Development
 
-This plugin supports only applications. However, if you develop Swift Package for one of
-supported platforms, you can easily use this plugin by creating a sample iOS/macOS project in your root
-directory and by adding your package as a dependency.
+This plugin also supports Swift Packages, allowing you to build and test them, including test-related features like code coverage. However, note that executable packages are not supported; the package must be a library targeting an Apple platform.
+
+Alternatively, to run and test your Swift Package on macOS or iOS, you can create a sample Xcode project in the root directory and add your package as a dependency.
 
 [nvim-tree]: https://github.com/nvim-tree/nvim-tree.lua
 [neo-tree]: https://github.com/nvim-neo-tree/neo-tree.nvim
