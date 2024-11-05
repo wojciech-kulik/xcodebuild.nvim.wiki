@@ -19,10 +19,12 @@ Available when using suggested key bindings:
 - Press `t` to run selected tests
 - Press `T` to re-run recently selected tests
 - Press `R` to reload test list
+- Press `X` to clear test list
 - Press `[` to jump to the previous failed test
 - Press `]` to jump to the next failed test
 - Press `<cr>` to expand or collapse the current node
 - Press `<tab>` to expand or collapse all classes
+- Press `g?` to show all key mappings
 - Press `q` to close the Test Explorer
 
 ## 💯  Code Coverage Report
