@@ -53,7 +53,7 @@ Below `setup` you can add some bindings. Check out [suggested key bindings](http
 ## 3. Install external tools
 
 ```bash
-brew install xcode-build-server xcbeautify ruby pipx
+brew install xcode-build-server xcbeautify ruby pipx rg
 gem install xcodeproj
 pipx install pymobiledevice3
 ```
