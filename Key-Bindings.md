@@ -10,6 +10,7 @@ Available when using suggested key bindings:
 - Press `<M-y>` - Move the selected device up
 - Press `<M-e>` - Move the selected device down
 - Press `<M-x>` - Remove the device from the list
+- Press `<M-a>` - Add device(s) to the list
 
 ## 📋  Logs Panel
 
