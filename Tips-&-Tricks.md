@@ -75,7 +75,8 @@ integrations = {
 DEST="$HOME/Library/xcodebuild.nvim/xcodebuild_offline" && \
   SOURCE="$HOME/.local/share/nvim/lazy/xcodebuild.nvim/tools/xcodebuild_offline" && \
   ME="$(whoami)" && \
-  sudo install -m 755 -o root -D "$SOURCE" "$DEST" && \
+  mkdir -p "$DEST" && \
+  sudo install -m 755 -o root "$SOURCE" "$DEST" && \
   sudo bash -c "echo \"$ME ALL = (ALL) NOPASSWD: $DEST\" >> /etc/sudoers"
 ```
 
