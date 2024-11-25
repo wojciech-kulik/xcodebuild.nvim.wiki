@@ -93,7 +93,8 @@ integrations = {
 DEST="$HOME/Library/xcodebuild.nvim/remote_debugger" && \
   SOURCE="$HOME/.local/share/nvim/lazy/xcodebuild.nvim/tools/remote_debugger" && \
   ME="$(whoami)" && \
-  sudo install -D -m 755 -o root "$SOURCE" "$DEST" && \
+  sudo install -d -m 755 -o root $(dirname "$DEST") && \
+  sudo install -m 755 -o root "$SOURCE" "$DEST" && \
   sudo bash -c "echo \"$ME ALL = (ALL) NOPASSWD: $DEST\" >> /etc/sudoers"
 ```
 
