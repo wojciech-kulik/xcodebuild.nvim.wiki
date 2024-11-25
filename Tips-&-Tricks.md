@@ -77,7 +77,7 @@ DEST="$HOME/Library/xcodebuild.nvim" && \
   ME="$(whoami)" && \
   sudo install -d -m 755 -o root "$DEST" && \
   sudo install -m 755 -o root "$SOURCE" "$DEST" && \
-  sudo bash -c "echo \"$ME ALL = (ALL) NOPASSWD: $DEST\" >> /etc/sudoers"
+  sudo bash -c "echo \"$ME ALL = (ALL) NOPASSWD: $DEST/xcodebuild_offline\" >> /etc/sudoers"
 ```
 
 &nbsp;
