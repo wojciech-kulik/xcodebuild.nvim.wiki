@@ -18,7 +18,7 @@
 | `XcodebuildQuickfixLine`     | Try fixing issues in the current line                    |
 | `XcodebuildCodeActions`      | Show code actions for the current line                   |
 
-## 🐞 Debugging
+## 🐞  Debugging
 
 | Command                            | Description                                |
 | ---------------------------------- | ------------------------------------------ |
