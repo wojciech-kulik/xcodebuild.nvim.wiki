@@ -17,6 +17,7 @@ Below is a list of all dependencies. However, you don't have to install all of t
 - [Xcodeproj] to manage project files within Neovim.
 - [Ruby] to use [Xcodeproj] gem.
 - [pymobiledevice3] to debug on physical devices and/or run apps on devices below iOS 17.
+- [jq] to extract some information from [pymobiledevice3].
 - [xcode-build-server] to make LSP work properly with xcodeproj/xcworkspace.
 - [codelldb] to debug applications.
 - [ripgrep] to find matching test files when using Swift Testing framework.
@@ -54,7 +55,7 @@ Below `setup` you can add some bindings. Check out [suggested key bindings](http
 ## 3. Install external tools
 
 ```bash
-brew install xcode-build-server xcbeautify ruby pipx rg
+brew install xcode-build-server xcbeautify ruby pipx rg jq
 gem install xcodeproj
 pipx install pymobiledevice3
 ```
@@ -136,3 +137,4 @@ Every function is documented and described both in the help and in the code.
 [Quick]: https://github.com/Quick/Quick
 [Integrations]: https://github.com/wojciech-kulik/xcodebuild.nvim/wiki/Integrations
 [ripgrep]: https://github.com/BurntSushi/ripgrep
+[jq]: https://github.com/jqlang/jq
