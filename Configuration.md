@@ -122,6 +122,7 @@
     },
     xcode_build_server = {
       enabled = false, -- run "xcode-build-server config" when scheme changes
+      guess_scheme = false, -- automatically select scheme based on the current file
     },
     nvim_tree = {
       enabled = true, -- enable updating Xcode project files when using nvim-tree
