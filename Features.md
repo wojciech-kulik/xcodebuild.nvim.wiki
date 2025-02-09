@@ -23,6 +23,7 @@
 - [x] [Swift Testing] integration to show test results for tests written using [Swift Testing] framework. See [#222](https://github.com/wojciech-kulik/xcodebuild.nvim/issues/222).
 - [x] Auto-detection of the target membership for new files.
 - [x] Picker with all available plugin actions.
+- [x] Symbolication of crash call stack.
 - [x] Highly customizable (many config options, auto commands, highlights, and user commands).
 
 &nbsp;
