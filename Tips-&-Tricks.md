@@ -241,6 +241,8 @@ However, you can integrate tools that add a hot reload feature for iOS apps. Her
 There is no easy way to debug view hierarchy outside of Xcode.  
 However, there is a paid alternative. If you are interested, check out this issue: [#213](https://github.com/wojciech-kulik/xcodebuild.nvim/issues/213).
 
+&nbsp;
+
 ## 💥  Symbolicate Crash
 
 The plugin automatically symbolicates the crash call stack visible in the nvim-dap-ui console window. However, symbolication may not be possible in certain scenarios, such as when running a macOS app. In such cases, you can use a solution provided by [@FelixLisczyk](https://github.com/FelixLisczyk) [HERE](https://github.com/wojciech-kulik/xcodebuild.nvim/issues/282#issuecomment-2646426639). This snippet allows you to select the call stack and view the symbolicated results in a new tab.
