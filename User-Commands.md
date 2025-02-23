@@ -46,6 +46,16 @@
 
 👉 To add a file to multiple targets use multi-select feature (by default `tab`).
 
+## 🌄  Previews
+
+ | Command                            | Description                   |
+ | ---------------------------------- | ------------------------------|
+ | `XcodebuildPreviewGenerate`        | Generate preview              |
+ | `XcodebuildPreviewGenerateAndShow` | Generate and show preview     |
+ | `XcodebuildPreviewShow`            | Show preview                  |
+ | `XcodebuildPreviewHide`            | Hide preview                  |
+ | `XcodebuildPreviewToggle`          | Toggle preview                |
+
 ## 🧪  Testing
 
 | Command                      | Description                               |
