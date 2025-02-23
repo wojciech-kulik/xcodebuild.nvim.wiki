@@ -113,6 +113,40 @@ This approach works especially well if you are using tmux.
 
 &nbsp;
 
+## 🖼️  Previews
+
+The plugin allows you to display previews for SwiftUI, UIKit, and AppKit views directly in your Neovim.
+
+https://github.com/user-attachments/assets/fb624f66-57dd-4c41-b74f-c12281a0f9f4
+
+Installation:
+
+ - Make sure that your terminal supports images.
+ - Install the [snacks.nvim] plugin to enable image support.
+ - Make sure that `image` snack is enabled.
+ - Install Swift Package [xcodebuild-nvim-preview] in your project.
+ - Configure the preview in `application(_:didFinishLaunchingWithOptions:)` function. You can also try putting it somewhere else, but it must be triggered automatically after the app launch without user interaction.
+
+    ```swift
+    import XcodebuildNvimPreview
+
+    func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) -> Bool {
+        // ...
+
+        XcodebuildNvimPreview.setup(view: MainView())
+
+        return true
+    }
+    ```
+
+ - Run `:XcodebuildPreviewGenerateAndShow` to generate and show the preview.
+
+> [!CAUTION]
+> snacks.nvim doesn't support clearing the in-memory cache right now, which makes it impossible to
+> refresh previews without restarting Neovim. If you want to use this feature, you either need to wait
+> until it is added ([#1394](https://github.com/folke/snacks.nvim/issues/1394)) or you can use my fork
+> where I removed the cache: [wojciech-kulik/snacks.nvim](https://github.com/wojciech-kulik/snacks.nvim).
+
 ## 🚦  Trouble
 
 If you like to have a nice panel with issues you can try [Trouble] plugin. Xcodebuild.nvim adds all errors and warnings to the quickfix list, so you can just open Trouble in `quickfix` mode and you should be able to see all issues.
@@ -397,3 +431,5 @@ Run `:XcodebuildFailingSnapshots` to see the list.
 [swift-snapshot-testing]: https://github.com/pointfreeco/swift-snapshot-testing
 [Trouble]: https://github.com/folke/trouble.nvim
 [fidget.nvim]: https://github.com/j-hui/fidget.nvim
+[snacks.nvim]: https://github.com/folke/snacks.nvim
+[xcodebuild-nvim-preview]: https://github.com/wojciech-kulik/xcodebuild-nvim-preview
