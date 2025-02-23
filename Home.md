@@ -7,6 +7,7 @@ Below is a list of all dependencies. However, you don't have to install all of t
 - [Neovim 0.9.5+][neovim]
 - [telescope.nvim] to present pickers.
 - [nui.nvim] to present floating code coverage report.
+- [snacks.nvim] to show previews for SwiftUI, UIKit, and AppKit views.
 - [nvim-tree], [neo-tree], or [oil.nvim] to visually manage your project files.
 - [nvim-dap] and [nvim-dap-ui] to debug apps.
 - [nvim-treesitter] + Swift parser to show test results for tests written using [Quick] framework.
@@ -36,6 +37,7 @@ return {
   dependencies = {
     "nvim-telescope/telescope.nvim",
     "MunifTanjim/nui.nvim",
+    "folke/snacks.nvim", -- (optional) to show previews
     "nvim-tree/nvim-tree.lua", -- (optional) to manage project files
     "stevearc/oil.nvim", -- (optional) to manage project files
     "nvim-treesitter/nvim-treesitter", -- (optional) for Quick tests support (required Swift parser)
@@ -138,3 +140,4 @@ Every function is documented and described both in the help and in the code.
 [Integrations]: https://github.com/wojciech-kulik/xcodebuild.nvim/wiki/Integrations
 [ripgrep]: https://github.com/BurntSushi/ripgrep
 [jq]: https://github.com/jqlang/jq
+[snacks.nvim]: https://github.com/folke/snacks.nvim
