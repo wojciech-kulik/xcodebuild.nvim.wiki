@@ -113,7 +113,7 @@ This approach works especially well if you are using tmux.
 
 &nbsp;
 
-## 🖼️  Previews
+## 🌄  Previews
 
 The plugin allows you to display previews for SwiftUI, UIKit, and AppKit views directly in your Neovim.
 
