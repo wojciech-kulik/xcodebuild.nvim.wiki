@@ -117,7 +117,7 @@ This approach works especially well if you are using tmux.
 
 The plugin allows you to display previews for SwiftUI, UIKit, and AppKit views directly in your Neovim.
 
-https://github.com/user-attachments/assets/fb624f66-57dd-4c41-b74f-c12281a0f9f4
+https://github.com/user-attachments/assets/4e4268a6-30e9-4c4e-bfeb-f2d6fcb98b71
 
 Installation:
 
