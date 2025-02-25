@@ -228,11 +228,23 @@ If you want to try out new features from sourcekit-lsp, you need to switch to Sw
 
 ## 🔥  Hot Reload
 
-In Neovim you can't use SwiftUI previews.  
-However, you can integrate tools that add a hot reload feature for iOS apps. Here are two essential tools that you need:
+To see changes in your view without rebuilding the app, use the "hot reload" feature offered by the `InjectionIII` app together with the `Inject` Swift Package:
 
 - https://github.com/johnno1962/InjectionIII
 - https://github.com/krzysztofzablocki/Inject
+
+### Short Installation Guide (SwiftUI)
+
+1. Add `Inject` Swift Package to your project.
+1. Add `@ObserveInjection var injection` to your view.
+1. Add `.enableInjection()` modifier at the end of your `body`.
+1. Add `-Xlinker -interposable` to `Other Linker Flags` in your Build Settings.
+   Each flag in a separate line.
+1. Install & run the `InjectionIII` app (download from repo releases).
+1. Click on the icon in the Menu Bar, select `Open Project`, and select your project folder.
+1. Run the app. Now, you should be able to modify your view and changes should be hot reloaded.
+
+For macOS, you may need to temporarily disable sandbox + `Disable Library Validation` in `Hardened Runtime` section.
 
 &nbsp;
 
