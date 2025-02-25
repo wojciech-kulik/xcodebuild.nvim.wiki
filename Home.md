@@ -95,6 +95,8 @@ Make sure to start Neovim in your project's root directory and run `XcodebuildSe
 The plugin needs several information like project file, scheme, config, device, and test plan to
 run commands.
 
+If the list of devices is empty, please check out the issue [#285](https://github.com/wojciech-kulik/xcodebuild.nvim/issues/285).
+
 Once the project is configured you can run `:XcodebuildPicker` to see all available actions.
 
 Remember, that all the information are available in the help `:h xcodebuild`.
