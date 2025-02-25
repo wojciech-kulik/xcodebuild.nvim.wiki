@@ -117,7 +117,7 @@ This approach works especially well if you are using tmux.
 
 The plugin allows you to display previews for SwiftUI, UIKit, and AppKit views directly in your Neovim.
 
-https://github.com/user-attachments/assets/5f9c9276-e477-4c56-b599-2ef7cb262961
+https://github.com/user-attachments/assets/ec6c6e96-667a-40a3-a9d3-a75c9c9cf272
 
 Installation:
 
@@ -125,8 +125,25 @@ Installation:
  - Install the [snacks.nvim] plugin to enable image support.
  - Make sure that `image` snack is enabled.
  - Install Swift Package [xcodebuild-nvim-preview] in your project.
- - Configure the preview in `application(_:didFinishLaunchingWithOptions:)` function. You can also try putting it somewhere else, but it must be triggered automatically after the app launch without user interaction.
+ - Configure the preview in a place that gets automatically called when the app starts. Examples:
 
+    SwiftUI (supports hot reload):
+    ```swift
+    import SwiftUI
+    import XcodebuildNvimPreview
+
+    @main
+    struct MyApp: App {
+        var body: some Scene {
+            WindowGroup {
+                MainView()
+                  .setupNvimPreview { HomeView() }
+            }
+        }
+    }
+    ```
+
+    UIKit (similar for AppKit):
     ```swift
     import XcodebuildNvimPreview
 
@@ -135,17 +152,29 @@ Installation:
 
         XcodebuildNvimPreview.setup(view: MainView())
 
+        // (optional) enable hot reload for preview (requires integration with `Inject`)
+        observeHotReload()
+            .sink { XcodebuildNvimPreview.setup(view: HomeView()) }
+            .store(in: &cancellables)
+
         return true
     }
     ```
 
  - Run `:XcodebuildPreviewGenerateAndShow` to generate and show the preview.
+   Alternatively, run `:XcodebuildPreviewGenerateAndShow hotReload` to keep
+   the app running for hot reloading.
+
 
 > [!CAUTION]
 > snacks.nvim doesn't support clearing the in-memory cache right now, which makes it impossible to
 > refresh previews without restarting Neovim. If you want to use this feature, you either need to wait
 > until it is added ([#1394](https://github.com/folke/snacks.nvim/issues/1394)) or you can use my fork
 > where I removed the cache: [wojciech-kulik/snacks.nvim](https://github.com/wojciech-kulik/snacks.nvim).
+
+> [!TIP]
+> If you want to use the hot reload feature, you need to integrate your app with `Inject` package.
+> Read more about it in [Tips & Tricks](https://github.com/wojciech-kulik/xcodebuild.nvim/wiki/Tips-&-Tricks#hot-reload).
 
 ## 🚦  Trouble
 
