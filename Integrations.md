@@ -117,7 +117,7 @@ This approach works especially well if you are using tmux.
 
 The plugin allows you to display previews for SwiftUI, UIKit, and AppKit views directly in your Neovim.
 
-By default, the plugin builds & runs the app to generate the preview, every time you request it. 
+Every time you request the preview, the plugin builds & runs the app to generate it. 
 This process can be significantly improved by adding [Hot Reload](https://github.com/wojciech-kulik/xcodebuild.nvim/wiki/Tips-&-Tricks#hot-reload) to your project.
 
 https://github.com/user-attachments/assets/ec6c6e96-667a-40a3-a9d3-a75c9c9cf272
