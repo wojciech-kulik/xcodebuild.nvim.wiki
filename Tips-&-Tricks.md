@@ -233,7 +233,7 @@ To see changes in your view without rebuilding the app, use the "hot reload" fea
 - https://github.com/johnno1962/InjectionIII
 - https://github.com/krzysztofzablocki/Inject
 
-### Short Installation Guide (SwiftUI)
+#### Short Installation Guide (SwiftUI)
 
 1. Add `Inject` Swift Package to your project.
 1. Add `@ObserveInjection var injection` to your view.
