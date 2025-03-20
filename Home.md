@@ -22,7 +22,7 @@ Below is a list of all dependencies. However, you don't have to install all of t
 - [xcode-build-server] to make LSP work properly with xcodeproj/xcworkspace.
 - [codelldb] to debug applications.
 - [ripgrep] to find matching test files when using Swift Testing framework.
-- [coreutils] to see macOS app logs without attaching debugger.
+- [coreutils] to print macOS app logs without attaching debugger.
 - [Xcode] to build, run, and test apps. Make sure that `xcodebuild` and `xcrun simctl` work correctly.
   Tested with Xcode 15+.
 
