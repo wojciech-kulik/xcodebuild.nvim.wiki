@@ -9,7 +9,7 @@ Available when using suggested key bindings:
 - Press `<C-r>` - Refresh the device list
 - Press `<M-y>` - Move the selected device up
 - Press `<M-e>` - Move the selected device down
-- Press `<M-x>` - Remove the device from the list
+- Press `<M-d>` - Remove the device from the list
 - Press `<M-a>` - Add device(s) to the list
 
 ## 📋  Logs Panel
