@@ -5,7 +5,7 @@ Below is a list of all dependencies. However, you don't have to install all of t
 **Neovim environment**
 
 - [Neovim 0.9.5+][neovim]
-- [telescope.nvim] to present pickers.
+- [telescope.nvim] or [fzf-lua] to present pickers.
 - [nui.nvim] to present floating code coverage report.
 - [snacks.nvim] to show previews for SwiftUI, UIKit, and AppKit views.
 - [nvim-tree], [neo-tree], or [oil.nvim] to visually manage your project files.
@@ -36,7 +36,8 @@ Below is a list of all dependencies. However, you don't have to install all of t
 return {
   "wojciech-kulik/xcodebuild.nvim",
   dependencies = {
-    "nvim-telescope/telescope.nvim",
+    "nvim-telescope/telescope.nvim", -- (optional) you must include telescope or fzf-lua
+    "ibhagwan/fzf-lua", -- (optional) you must include telescope or fzf-lua
     "MunifTanjim/nui.nvim",
     "folke/snacks.nvim", -- (optional) to show previews
     "nvim-tree/nvim-tree.lua", -- (optional) to manage project files
@@ -130,6 +131,7 @@ Every function is documented and described both in the help and in the code.
 [nvim-treesitter]: https://github.com/nvim-treesitter/nvim-treesitter
 [nui.nvim]: https://github.com/MunifTanjim/nui.nvim
 [telescope.nvim]: https://github.com/nvim-telescope/telescope.nvim
+[fzf-lua]: https://github.com/ibhagwan/fzf-lua/
 [neovim]: https://neovim.io
 [lualine.nvim]: https://github.com/nvim-lualine/lualine.nvim
 [xcbeautify]: https://github.com/tuist/xcbeautify
