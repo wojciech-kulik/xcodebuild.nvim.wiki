@@ -5,7 +5,7 @@ Below is a list of all dependencies. However, you don't have to install all of t
 **Neovim environment**
 
 - [Neovim 0.9.5+][neovim]
-- [telescope.nvim] or [fzf-lua] to present pickers.
+- [telescope.nvim], [fzf-lua], or [snacks.nvim] to present pickers.
 - [nui.nvim] to present floating code coverage report.
 - [snacks.nvim] to show previews for SwiftUI, UIKit, and AppKit views.
 - [nvim-tree], [neo-tree], or [oil.nvim] to visually manage your project files.
@@ -36,10 +36,10 @@ Below is a list of all dependencies. However, you don't have to install all of t
 return {
   "wojciech-kulik/xcodebuild.nvim",
   dependencies = {
-    "nvim-telescope/telescope.nvim", -- (optional) you must include telescope or fzf-lua
-    "ibhagwan/fzf-lua", -- (optional) you must include telescope or fzf-lua
+    "nvim-telescope/telescope.nvim", -- (optional) you must include telescope, fzf-lua, or snacks.nvim
+    "ibhagwan/fzf-lua", -- (optional) you must include telescope, fzf-lua, or snacks.nvim
+    "folke/snacks.nvim", -- (optional) to show previews or pickers
     "MunifTanjim/nui.nvim",
-    "folke/snacks.nvim", -- (optional) to show previews
     "nvim-tree/nvim-tree.lua", -- (optional) to manage project files
     "stevearc/oil.nvim", -- (optional) to manage project files
     "nvim-treesitter/nvim-treesitter", -- (optional) for Quick tests support (required Swift parser)
