@@ -140,6 +140,7 @@
     quick = { -- integration with Swift test framework: github.com/Quick/Quick
       enabled = true, -- enable Quick tests support (requires Swift parser for nvim-treesitter)
     },
+    -- first installed & enabled picker will be used:
     telescope_nvim = {
       enabled = true, -- enable telescope picker
     },
