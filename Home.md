@@ -36,9 +36,14 @@ Below is a list of all dependencies. However, you don't have to install all of t
 return {
   "wojciech-kulik/xcodebuild.nvim",
   dependencies = {
-    "nvim-telescope/telescope.nvim", -- (optional) you must include telescope, fzf-lua, or snacks.nvim
-    "ibhagwan/fzf-lua", -- (optional) you must include telescope, fzf-lua, or snacks.nvim
-    "folke/snacks.nvim", -- (optional) to show previews or pickers
+    -- Uncomment a picker that you want to use, snacks.nvim might be additionally 
+    -- useful to show previews and failing snapshots.
+
+    -- You must select at least one:
+    -- "nvim-telescope/telescope.nvim",
+    -- "ibhagwan/fzf-lua",
+    -- "folke/snacks.nvim", -- (optional) to show previews
+
     "MunifTanjim/nui.nvim",
     "nvim-tree/nvim-tree.lua", -- (optional) to manage project files
     "stevearc/oil.nvim", -- (optional) to manage project files
