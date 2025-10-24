@@ -168,13 +168,6 @@ Installation:
    Alternatively, run `:XcodebuildPreviewGenerateAndShow hotReload` to keep
    the app running for hot reloading.
 
-
-> [!CAUTION]
-> snacks.nvim doesn't support clearing the in-memory cache right now, which makes it impossible to
-> refresh previews without restarting Neovim. If you want to use this feature, you either need to wait
-> until it is added ([#1394](https://github.com/folke/snacks.nvim/issues/1394)) or you can use my fork
-> where I removed the cache: [wojciech-kulik/snacks.nvim](https://github.com/wojciech-kulik/snacks.nvim).
-
 > [!TIP]
 > If you want to use the hot reload feature, you need to integrate your app with `Inject` package.
 > Read more about it in [Tips & Tricks](https://github.com/wojciech-kulik/xcodebuild.nvim/wiki/Tips-&-Tricks#hot-reload).
