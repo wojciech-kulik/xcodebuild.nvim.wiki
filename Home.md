@@ -92,7 +92,7 @@ Check out [available integrations][integrations] and pick which one you want to 
 
 ## 6. Improve build time
 
-Optionally, you can apply [this workaround](https://github.com/wojciech-kulik/xcodebuild.nvim/wiki/Tips-&-Tricks#%EF%B8%8Fimprove-build-time) to improve build time.
+If you use Xcode version below 26, you can apply [this workaround](https://github.com/wojciech-kulik/xcodebuild.nvim/wiki/Tips-&-Tricks#%EF%B8%8Fimprove-build-time) to improve build time.
 
 &nbsp;
 
