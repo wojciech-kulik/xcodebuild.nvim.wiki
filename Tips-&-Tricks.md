@@ -1,5 +1,8 @@
 ## ⏱️  Improve Build Time
 
+> [!NOTE]
+> This issue has been resolved in Xcode 26.
+
 `xcodebuild` CLI tool is slower than Xcode. This section provides a workaround to improve the build time.
 
 The issue is caused by the fact that `xcodebuild` tries to connect to the Apple
