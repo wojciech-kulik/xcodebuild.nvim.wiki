@@ -20,7 +20,6 @@ Below is a list of all dependencies. However, you don't have to install all of t
 - [pymobiledevice3] to debug on physical devices and/or run apps on devices below iOS 17.
 - [jq] to extract some information from [pymobiledevice3].
 - [xcode-build-server] to make LSP work properly with xcodeproj/xcworkspace.
-- [codelldb] to debug applications.
 - [ripgrep] to find matching test files when using Swift Testing framework.
 - [coreutils] to print macOS app logs without attaching debugger.
 - [Xcode] to build, run, and test apps. Make sure that `xcodebuild` and `xcrun simctl` work correctly.
@@ -144,7 +143,6 @@ Every function is documented and described both in the help and in the code.
 [ruby]: https://www.ruby-lang.org
 [pymobiledevice3]: https://github.com/doronz88/pymobiledevice3
 [xcode-build-server]: https://github.com/SolaWing/xcode-build-server
-[codelldb]: https://github.com/vadimcn/codelldb
 [xcode]: https://developer.apple.com/xcode/
 [Quick]: https://github.com/Quick/Quick
 [Integrations]: https://github.com/wojciech-kulik/xcodebuild.nvim/wiki/Integrations
