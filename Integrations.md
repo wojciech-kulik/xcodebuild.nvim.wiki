@@ -21,10 +21,14 @@ extension will present for you all panels with stack, breakpoints, variables, lo
 
 To configure DAP for development:
 
-- Download codelldb VS Code plugin from: [HERE][codelldb-download]. For macOS use `darwin` version.
-- Unzip `vsix` file and set paths in the configuration below.
 - Install also [nvim-dap-ui] for a nice GUI to debug.
 - Make sure to enable `console` window from `nvim-dap-ui` to see simulator logs.
+
+Extra steps when using Xcode version below 16:
+
+- Download codelldb VS Code plugin from: [HERE][codelldb-download]. For macOS use `darwin` version.
+- Unzip `vsix` file and set paths in the configuration below.
+- Update `codelldb` integration config (node: `integrations.codelldb`).
 
 ```lua
 return {
@@ -33,11 +37,7 @@ return {
     "wojciech-kulik/xcodebuild.nvim"
   },
   config = function()
-    local xcodebuild = require("xcodebuild.integrations.dap")
-    -- SAMPLE PATH, change it to your local codelldb path
-    local codelldbPath = os.getenv("HOME") .. "/tools/codelldb-aarch64-darwin/extension/adapter/codelldb"
-
-    xcodebuild.setup(codelldbPath)
+    require("xcodebuild.integrations.dap").setup()
 
     vim.keymap.set("n", "<leader>dd", xcodebuild.build_and_debug, { desc = "Build & Debug" })
     vim.keymap.set("n", "<leader>dr", xcodebuild.debug_without_build, { desc = "Debug Without Building" })
