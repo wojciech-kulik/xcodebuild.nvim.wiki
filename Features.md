@@ -22,6 +22,7 @@
 - [x] [swift-snapshot-testing] integration to present diff views for failing snapshot tests.
 - [x] [Quick] integration to show test results for tests written using [Quick] framework.
 - [x] [Swift Testing] integration to show test results for tests written using [Swift Testing] framework. See [#222](https://github.com/wojciech-kulik/xcodebuild.nvim/issues/222).
+- [x] Swift Macros approval flow.
 - [x] Auto-detection of the target membership for new files.
 - [x] Picker with all available plugin actions.
 - [x] Symbolication of crash call stack.
