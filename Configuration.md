@@ -116,6 +116,12 @@
       refresh_devices = "<C-r>", -- refresh devices list
     },
   },
+  macro_picker = {
+    auto_show_on_error = true, -- automatically show macro approval picker when build fails due to unapproved macros
+    mappings = {
+      approve_macro = "<C-a>", -- approve the selected macro
+    },
+  },
   integrations = {
     pymobiledevice = {
       enabled = true, -- enable pymobiledevice integration (requires configuration, see: `:h xcodebuild.remote-debugger`)
