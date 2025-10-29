@@ -89,6 +89,12 @@
 | `XcodebuildTestExplorerRunSelectedTests` | Run Selected Tests             |
 | `XcodebuildTestExplorerRerunTests`       | Re-run recently selected tests |
 
+## 🤖 Swift Macros
+
+| Command                                  | Description                         |
+| ---------------------------------------- | ----------------------------------- |
+| `XcodebuildApproveMacros`                | Show picker to approve Swift macros |
+
 ## 📦  Configuration
 
 | Command                    | Description                         |
