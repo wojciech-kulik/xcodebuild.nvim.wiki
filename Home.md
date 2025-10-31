@@ -15,8 +15,7 @@ Below is a list of all dependencies. However, you don't have to install all of t
 **External tools**
 
 - [xcbeautify] to format Xcode logs (you can set a different tool or disable formatting in the config).
-- [Xcodeproj] to manage project files within Neovim.
-- [Ruby] to use [Xcodeproj] gem.
+- [XcodeProjectCLI] to manage project files within Neovim.
 - [pymobiledevice3] to debug on physical devices and/or run apps on devices below iOS 17.
 - [jq] to extract some information from [pymobiledevice3].
 - [xcode-build-server] to make LSP work properly with xcodeproj/xcworkspace.
@@ -63,8 +62,8 @@ Below `setup` you can add some bindings. Check out [suggested key bindings](http
 ## 3. Install external tools
 
 ```bash
-brew install xcode-build-server xcbeautify ruby pipx rg jq coreutils
-gem install xcodeproj
+brew install xcode-build-server xcbeautify pipx rg jq coreutils
+brew install wojciech-kulik/tap/xcp
 pipx install pymobiledevice3
 ```
 
@@ -139,8 +138,7 @@ Every function is documented and described both in the help and in the code.
 [neovim]: https://neovim.io
 [lualine.nvim]: https://github.com/nvim-lualine/lualine.nvim
 [xcbeautify]: https://github.com/tuist/xcbeautify
-[xcodeproj]: https://github.com/CocoaPods/Xcodeproj
-[ruby]: https://www.ruby-lang.org
+[XcodeProjectCLI]: https://github.com/wojciech-kulik/XcodeProjectCLI
 [pymobiledevice3]: https://github.com/doronz88/pymobiledevice3
 [xcode-build-server]: https://github.com/SolaWing/xcode-build-server
 [xcode]: https://developer.apple.com/xcode/
