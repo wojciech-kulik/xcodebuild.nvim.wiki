@@ -243,6 +243,7 @@ To see changes in your view without rebuilding the app, use the "hot reload" fea
 1. Add `.enableInjection()` modifier at the end of your `body`.
 1. Add `-Xlinker -interposable` to `Other Linker Flags` in your Build Settings.
    Each flag in a separate line.
+1. Add "User-Defined Setting" `EMIT_FRONTEND_COMMAND_LINES = YES` in your Build Settings - press "+" in the top-left corner.
 1. Install & run the `InjectionIII` app (download from repo releases).
 1. Click on the icon in the Menu Bar, select `Open Project`, and select your project folder.
 1. Run the app. Now, you should be able to modify your view and changes should be hot reloaded.
