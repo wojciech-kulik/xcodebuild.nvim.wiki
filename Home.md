@@ -137,7 +137,7 @@ Every function is documented and described both in the help and in the code.
 [neovim]: https://neovim.io
 [lualine.nvim]: https://github.com/nvim-lualine/lualine.nvim
 [xcbeautify]: https://github.com/tuist/xcbeautify
-[XcodeProjectCLI]: https://github.com/wojciech-kulik/XcodeProjectCLI
+[XcodeProjectCLI (xcp)]: https://github.com/wojciech-kulik/XcodeProjectCLI
 [pymobiledevice3]: https://github.com/doronz88/pymobiledevice3
 [xcode-build-server]: https://github.com/SolaWing/xcode-build-server
 [xcode]: https://developer.apple.com/xcode/
