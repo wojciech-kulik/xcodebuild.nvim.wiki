@@ -62,8 +62,7 @@ Below `setup` you can add some bindings. Check out [suggested key bindings](http
 ## 3. Install external tools
 
 ```bash
-brew install xcode-build-server xcbeautify pipx rg jq coreutils
-brew install wojciech-kulik/tap/xcp
+brew install xcp xcode-build-server xcbeautify pipx rg jq coreutils
 pipx install pymobiledevice3
 ```
 
