@@ -24,13 +24,16 @@ return {
   "neovim/nvim-lspconfig",
   event = { "BufReadPre", "BufNewFile" },
   dependencies = {
-    "hrsh7th/cmp-nvim-lsp",
+    { "hrsh7th/cmp-nvim-lsp" }, -- choose which plugin you use
+    { "saghen/blink.cmp" }, -- choose which plugin you use
     { "antosha417/nvim-lsp-file-operations", config = true },
   },
   config = function()
+    -- choose which plugin you use:
+    local capabilities = require("cmp_nvim_lsp").default_capabilities()
+    -- local capabilities = require("blink.cmp").default_capabilities()
+
     local lspconfig = vim.lsp.config
-    local cmp_nvim_lsp = require("cmp_nvim_lsp")
-    local capabilities = cmp_nvim_lsp.default_capabilities()
     local opts = { noremap = true, silent = true }
     local on_attach = function(_, bufnr)
       opts.buffer = bufnr
