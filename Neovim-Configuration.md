@@ -14,7 +14,7 @@ Here you can find my sample config for iOS development. You can try it out witho
 
 ## 🧰  LSP
 
-Apple provides together with Xcode an LSP server called `sourcekit-lsp`. You can integrate it by using [nvim-lspconfig] plugin. To properly display code completion you will also need [nvim-cmp]. On top of that, you also need Build Server Protocol (BSP), which will let the LSP understand the project structure (`xcodeproj` / `xcworkspace`). For that purpose, you need to install [xcode-build-server].
+Apple provides together with Xcode an LSP server called `sourcekit-lsp`. You can integrate it by using [nvim-lspconfig] plugin. To properly display code completion you will also need [nvim-cmp] or [blink.cmp]. On top of that, you also need Build Server Protocol (BSP), which will let the LSP understand the project structure (`xcodeproj` / `xcworkspace`). For that purpose, you need to install [xcode-build-server].
 
 <details>
   <summary>👉 nvim-lspconfig configuration</summary>
@@ -386,5 +386,6 @@ return {
 [conform.nvim]: https://github.com/stevearc/conform.nvim
 [nvim-lspconfig]: https://github.com/neovim/nvim-lspconfig
 [nvim-cmp]: https://github.com/hrsh7th/nvim-cmp
+[blink.cmp]: https://github.com/saghen/blink.cmp
 [xcode-build-server]: https://github.com/SolaWing/xcode-build-server
 [nvim-lint]: https://github.com/mfussenegger/nvim-lint
