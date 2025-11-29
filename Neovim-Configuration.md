@@ -160,6 +160,39 @@ xcode-build-server config -project <xcodeproj> -scheme <scheme>
 Make sure to call it from your project root directory. It should create `buildServer.json`. Open it and make sure that all the information there is correct.
 </details>
 
+
+<details>
+  <summary>👉 Improved LSP diagnostic icons</summary>
+
+```lua
+local signs = { Error = " ", Warn = " ", Hint = "󰠠 ", Info = " " }
+
+for type, icon in pairs(signs) do
+  local hl = "DiagnosticSign" .. type
+  vim.fn.sign_define(hl, { text = icon, texthl = hl, numhl = "" })
+end
+
+vim.diagnostic.config({
+  float = { border = "rounded" },
+  virtual_text = true,
+  signs = {
+    text = {
+      [vim.diagnostic.severity.ERROR] = signs.Error,
+      [vim.diagnostic.severity.WARN] = signs.Warn,
+      [vim.diagnostic.severity.HINT] = signs.Hint,
+      [vim.diagnostic.severity.INFO] = signs.Info,
+    },
+    linehl = {
+      [vim.diagnostic.severity.ERROR] = "ErrorMsg",
+    },
+    numhl = {
+      [vim.diagnostic.severity.WARN] = "WarningMsg",
+    },
+  },
+})
+```
+</details>
+
 Once all steps are finished, you should be able to open your project in Neovim and see working code completion. If something doesn't work, make sure to run a clean build from Xcode first. Also, you can run `:LspInfo` to see if the LSP is properly attached and the root directory is detected.
 
 &nbsp;
