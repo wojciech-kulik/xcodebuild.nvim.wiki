@@ -22,7 +22,6 @@ Apple provides together with Xcode an LSP server called `sourcekit-lsp`. You can
 ```lua
 return {
   "neovim/nvim-lspconfig",
-  event = { "BufReadPre", "BufNewFile" },
   dependencies = {
     { "hrsh7th/cmp-nvim-lsp" }, -- choose which plugin you use
     { "saghen/blink.cmp" }, -- choose which plugin you use
@@ -59,6 +58,7 @@ return {
       end,
       cmd = { vim.trim(vim.fn.system("xcrun -f sourcekit-lsp")) }
     })
+    vim.lsp.enable("sourcekit")
 
     -- nice icons
     local signs = { Error = " ", Warn = " ", Hint = "󰠠 ", Info = " " }
