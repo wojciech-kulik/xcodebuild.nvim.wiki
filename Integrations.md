@@ -156,7 +156,7 @@ Installation:
 
         XcodebuildNvimPreview.setup(view: MainView())
 
-        // (optional) enable hot reload for preview (requires integration with `Inject`)
+        // (optional) enable hot reload for preview (requires integration with `HotSwiftUI`)
         observeHotReload()
             .sink { XcodebuildNvimPreview.setup(view: HomeView()) }
             .store(in: &cancellables)
@@ -170,7 +170,7 @@ Installation:
    the app running for hot reloading.
 
 > [!TIP]
-> If you want to use the hot reload feature, you need to integrate your app with `Inject` package. Also, please remember to 
+> If you want to use the hot reload feature, you need to integrate your app with `HotSwiftUI` package. Also, please remember to 
 > set `vim.opt.autoread = true`, so that the buffer can automatically refresh.
 > Read more about it in [Tips & Tricks](https://github.com/wojciech-kulik/xcodebuild.nvim/wiki/Tips-&-Tricks#hot-reload).
 
