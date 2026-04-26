@@ -252,6 +252,9 @@ If something doesn't work, please first make sure that you followed all steps pr
 
 For macOS, you may need to temporarily disable sandbox + `Disable Library Validation` in `Hardened Runtime` section.
 
+You can test it with the demo project I prepared - just try editing `UpcomingEpisodeView.swift`. Please note that those changes are not in the `main` branch:  
+https://github.com/wojciech-kulik/SwiftUI-Redux-Demo/tree/xcodebuild-preview-test
+
 &nbsp;
 
 ## 🐞  View Hierarchy
