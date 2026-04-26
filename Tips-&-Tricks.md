@@ -231,22 +231,24 @@ If you want to try out new features from sourcekit-lsp, you need to switch to Sw
 
 ## 🔥  Hot Reload
 
-To see changes in your view without rebuilding the app, use the "hot reload" feature offered by the `InjectionIII` app together with the `Inject` Swift Package:
+To see changes in your view without rebuilding the app, use the "hot reload" feature offered by the `InjectionNext` app together with the `HotSwiftUI` Swift Package:
 
-- https://github.com/johnno1962/InjectionIII
-- https://github.com/krzysztofzablocki/Inject
+- https://github.com/johnno1962/InjectionNext
+- https://github.com/johnno1962/HotSwiftUI
 
 **Short Installation Guide (SwiftUI)**
 
-1. Add `Inject` Swift Package to your project.
+1. Add `HotSwiftUI` and `InjectionNext` Swift Packages to your project.
+1. Add `@_exported import HotSwiftUI`
 1. Add `@ObserveInjection var injection` to your view.
 1. Add `.enableInjection()` modifier at the end of your `body`.
 1. Add `-Xlinker -interposable` to `Other Linker Flags` in your Build Settings.
    Each flag in a separate line.
-1. Add "User-Defined Setting" `EMIT_FRONTEND_COMMAND_LINES = YES` in your Build Settings - press "+" in the top-left corner.
-1. Install & run the `InjectionIII` app (download from repo releases).
-1. Click on the icon in the Menu Bar, select `Open Project`, and select your project folder.
+1. Download & run the `InjectionNext` app (download from repo releases).
+1. Click on the icon in the Menu Bar, select `... or Watch Project`, and select your project folder.
 1. Run the app. Now, you should be able to modify your view and changes should be hot reloaded.
+
+If something doesn't work, please first make sure that you followed all steps provided in README in the repositories responsible for the hot reload. 
 
 For macOS, you may need to temporarily disable sandbox + `Disable Library Validation` in `Hardened Runtime` section.
 
