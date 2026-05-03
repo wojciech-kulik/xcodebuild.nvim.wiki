@@ -276,6 +276,7 @@ Below you can find a list of all available auto commands.
 | `XcodebuildCoverageToggled`        | `(Bool)`                                                                           |
 | `XcodebuildCoverageReportToggled`  | `visible (Bool), bufnr (Int?), winnr (Int?)`                                       |
 | `XcodebuildLogsToggled`            | `visible (Bool), bufnr (Int?), winnr (Int?)`                                       |
+| `XcodebuildCwdChanged`             | none                                                                               |
 
 &nbsp;
 
